@@ -9,4 +9,8 @@ Dashboard für die Geschäftsführung von Octopus Energy Deutschland:
 
 `index.html` lädt die Daten aus `data.json`. Die Rohdaten liegen als Excel in `exports/`.
 
-Lokal ansehen: `index.html` einfach per Doppelklick öffnen. Die Daten kommen dann aus `data.js`, einer Kopie von `data.json`. Wer `data.json` ändert, muss `data.js` neu erzeugen.
+Lokal ansehen: `index.html` einfach per Doppelklick öffnen. Die Daten kommen dann aus `data.js`, einer Kopie von `data.json`. Wer `data.json` ändert, erzeugt `data.js` neu mit `python scripts/build_datajs.py`.
+
+## Wöchentliche E-Mail
+
+`python scripts/build_email.py` baut aus `data.json` die Datei `email.html`: das Dashboard als E-Mail (nur Tabellen und Inline-Styles, ohne Klick lesbar). Eine geplante Aufgabe in Claude aktualisiert die Daten jeden Montag früh (Eastern Time) und verschickt diese E-Mail.
