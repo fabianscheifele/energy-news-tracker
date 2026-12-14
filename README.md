@@ -9,4 +9,4 @@ Dashboard für die Geschäftsführung von Octopus Energy Deutschland:
 
 `index.html` lädt die Daten aus `data.json`. Die Rohdaten liegen als Excel in `exports/`.
 
-Lokal ansehen: `python -m http.server` im Ordner starten und http://localhost:8000 öffnen (ein direktes Öffnen der Datei blockiert der Browser beim Laden von `data.json`).
+Lokal ansehen: `index.html` einfach per Doppelklick öffnen. Die Daten kommen dann aus `data.js`, einer Kopie von `data.json`. Wer `data.json` ändert, muss `data.js` neu erzeugen.
