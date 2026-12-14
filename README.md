@@ -1,2 +1,12 @@
-# energy news tracker
+# Energy News Tracker – Octopus Energy Deutschland
 
+Nachrichten und Feedback-Dashboard für neue Energieanbieter in Deutschland (Octopus Energy, 1KOMMA5°, Enpal, Tibber):
+
+- Top 5 Themen im deutschen Energiemarkt der Woche, mit weiteren Quellen und Kommunikationsvorschlägen
+- Das gewählte Unternehmen in den Medien, mit Zusammenfassung und Stimmung (+/−)
+- Kundenfeedback: Bewertungen auf Trustpilot, Check24, Verivox und Google Maps mit Verlauf
+- Social Media: Themen und Stimmung auf LinkedIn und Facebook
+
+`index.html` lädt die Daten aus `data.json`. Die Rohdaten liegen als Excel in `exports/`.
+
+Lokal ansehen: `python -m http.server` im Ordner starten und http://localhost:8000 öffnen (ein direktes Öffnen der Datei blockiert der Browser beim Laden von `data.json`).
