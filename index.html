@@ -103,6 +103,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}
 </div></section>
 
 <footer><div class="w" id="foot"></div></footer>
+<script src="data.js"></script>
 <script>
 {
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -110,7 +111,7 @@ const sh=x=>({'n-tv.de':'n-tv','NDR.de':'NDR','DIE ZEIT':'ZEIT','pv magazine Deu
 const host=u=>{try{return new URL(u).hostname.replace('www.','')}catch(e){return ''}};
 const fmt=d=>new Date(d+'T12:00:00').toLocaleDateString('de-DE',{day:'numeric',month:'short'});
 const cols={Trustpilot:'var(--s1)',Check24:'var(--s2)',Verivox:'var(--s3)'};
-fetch('data.json').then(r=>r.json()).then(D=>{
+(window.DASHBOARD_DATA?Promise.resolve(window.DASHBOARD_DATA):fetch('data.json').then(r=>r.json())).then(D=>{
  const O=D.octopus,pos=O.filter(a=>a.pro).length,neg=O.filter(a=>a.con).length,earned=O.filter(a=>!/press release|sponsored/i.test(a.type)).length;
  const rated=D.reviews.sources.filter(s=>s.score!=null);
  const avg=(rated.reduce((a,s)=>a+s.score,0)/rated.length).toFixed(1);
