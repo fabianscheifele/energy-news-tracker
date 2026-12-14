@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Octopus Energy Deutschland News-Dashboard</title>
+<meta name="claude:search" content="Wöchentliches Management-Dashboard für einen Energieversorger in Deutschland: die fünf wichtigsten Energiemarkt-Themen der Woche mit weiteren Quellen und Kommunikationsansätzen, alle Artikel über das Unternehmen mit Zusammenfassung und Plus-/Minus-Spalten, Social-Media-Themen als Treemap und Kundenbewertungen mit Verlauf. Auch Pressespiegel, Medienmonitor oder News- und Stimmungs-Tracker genannt.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0a24);--ink:light-dark(#140a2e,#f2eefc);--mute:light-dark(#5b5470,#a9a2c2);--line:light-dark(#e6e2f0,#2a2347);--band:#180048;--bandink:#ffffff;--acc:#f050f8;--pos:light-dark(#0a7a3a,#4fd486);--neg:light-dark(#c0283a,#ff7a88);--card:light-dark(#f7f5fc,#18123a);--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--band);color:var(--bandink);padding:28px 0 36px}
+header small{color:#cfc4ff}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:10px 0 14px;font-weight:800;max-width:24ch}
+header p{max-width:70ch;margin:0;color:#e4dcff}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.kpi{background:rgba(255,255,255,.08);border-radius:10px;padding:14px 16px}
+.kpi b{display:block;font-size:34px;line-height:1.1;font-weight:800}
+.kpi span{font-size:14px;color:#e4dcff}
+.kpi.hot{background:var(--acc);color:#180048}.kpi.hot span{color:#180048}
+nav.scroll{display:flex;gap:18px;white-space:nowrap;padding:12px 20px;max-width:1240px;margin:0 auto;font-weight:600}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+section{padding:34px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;line-height:1.15;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 20px;font-size:15px}
+ol.mk{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ol.mk li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;background:var(--card);border-radius:10px;padding:16px}
+.rk{font-size:30px;font-weight:800;color:var(--acc);line-height:1}
+.mk h3{margin:0 0 4px;font-size:17px;line-height:1.35}
+.meta{font-size:14px;color:var(--mute)}
+.bar{height:6px;background:var(--line);border-radius:3px;margin-top:8px;max-width:260px}.bar i{display:block;height:100%;background:var(--acc);border-radius:3px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:8px 10px;border-bottom:2px solid var(--line)}
+td{vertical-align:top;padding:14px 10px;border-bottom:1px solid var(--line)}
+td.t{width:34%}td.t b{display:block;line-height:1.35}
+td.p{color:var(--pos);width:16%}td.n{color:var(--neg);width:16%}
+td.p:not(:empty)::first-letter,td.n:not(:empty)::first-letter{font-weight:800}
+.tag{display:inline-block;font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:20px;padding:0 8px;margin-top:4px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:22px}
+.tile{background:var(--card);border-radius:10px;padding:14px 16px}
+.tile b{font-size:32px;font-weight:800;display:block;line-height:1.1}
+.tile .d{font-size:14px;color:var(--mute)}
+.tile .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.chart{position:relative}svg{width:100%;height:280px;display:block}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;display:none;white-space:nowrap}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:8px 0}
+.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.note{font-size:14px;color:var(--mute);background:var(--card);border-radius:8px;padding:10px 14px;margin-top:14px}
+details{margin-top:12px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.tms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:20px}.pl{margin:0 0 6px;font-size:18px}.tm{position:relative;height:400px}.method{margin-top:18px;background:var(--card);border-radius:10px;padding:14px 18px;font-size:15px}.method h3{margin:0 0 6px;font-size:17px}.method dt{font-weight:700;margin-top:8px}.method dd{margin:2px 0 0}
+.tm div{position:absolute;border:2px solid var(--bg);border-radius:6px;padding:8px 10px;overflow:hidden;color:#180048;font-size:13px;line-height:1.3}
+.tm b{display:block;font-size:15px;line-height:1.2;margin-bottom:2px}
+.tm div:hover{outline:2px solid var(--ink)}
+.scale{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px;font-size:14px}
+.scale i{display:inline-block;width:140px;height:10px;border-radius:5px;background:linear-gradient(90deg,#e5484d,#f2c94c,#2e9e5b)}
+@media(max-width:600px){.tm{height:560px}}
+.comms{margin-top:12px;background:var(--bg);border-left:4px solid var(--acc);border-radius:6px;padding:10px 14px;font-size:15px}
+.comms p{margin:4px 0}.comms span{font-weight:700}
+.alt{margin-top:10px;font-size:14px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}.alt b{margin-right:2px}.alt a{display:inline-block;padding:3px 10px;border:1px solid var(--line);border-radius:14px;text-decoration:none;background:var(--bg)}.alt a:hover{border-color:var(--acc)}
+footer{padding:26px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:5.5em;text-align:start;width:auto!important}.stack td::before{content:attr(data-l);float:inline-start;width:5em;margin-inline-start:-5.5em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<header><div class="w">
+<small id="stamp">Management-Dashboard · Octopus Energy Deutschland</small>
+<h1 id="head">Briefing wird geladen</h1>
+<p id="lede"></p>
+<div class="kpis" id="kpis"></div>
+</div></header>
+<nav class="scroll"><a href="#market">Marktnachrichten</a><a href="#octopus">Octopus in den Medien</a><a href="#social">Social Media</a><a href="#reviews">Kundenfeedback</a></nav>
+
+<section id="market"><div class="w">
+<h2>Was letzte Woche im deutschen Energiemarkt passiert ist</h2>
+<p class="sub" id="msub"></p>
+<ol class="mk" id="mk"></ol>
+</div></section>
+
+<section id="octopus"><div class="w">
+<h2>Octopus in den Medien</h2>
+<p class="sub" id="osub"></p>
+<table class="stack"><thead><tr><th>Artikel</th><th>Zusammenfassung</th><th>+ Positiv</th><th>− Negativ</th></tr></thead><tbody id="ob"></tbody></table>
+</div></section>
+
+<section id="social"><div class="w">
+<h2 id="sh">Worüber auf Social Media über Octopus gesprochen wird</h2>
+<p class="sub" id="ssub"></p>
+<div class="tms"><div><h3 class="pl">LinkedIn <span class="meta" id="lim"></span></h3><div class="tm" id="tmli" role="img" aria-label="Treemap LinkedIn-Themen"></div></div><div><h3 class="pl">Facebook <span class="meta" id="fbm"></span></h3><div class="tm" id="tmfb" role="img" aria-label="Treemap Facebook-Themen"></div></div></div>
+<div class="scale"><span>Negativ</span><i></i><span>Positiv</span><span class="meta">Die Größe zeigt das Engagement (Reaktionen, Kommentare, Reposts), die Farbe die durchschnittliche Stimmung gegenüber Octopus.</span></div>
+<div class="method"><h3>So werden die Daten gesammelt</h3><dl id="meth"></dl></div>
+<details><summary>Themendaten als Tabelle anzeigen</summary><div class="scroll"><table id="stab"></table></div></details>
+</div></section>
+
+<section id="reviews"><div class="w">
+<h2>Kundenfeedback</h2>
+<p class="sub">Durchschnittliche Sternebewertung (von 5) je Portal. Jede Kachel vergleicht den heutigen Wert mit dem ältesten verfügbaren Wert der letzten sechs Monate.</p>
+<div class="tiles" id="tiles"></div>
+<div class="legend" id="lg"></div>
+<div class="chart"><svg id="ch" role="img" aria-label="Bewertung je Portal im Zeitverlauf"></svg><div class="tip" id="tip"></div></div>
+<p class="note" id="hnote"></p>
+<details><summary>Bewertungsdaten als Tabelle anzeigen</summary><div class="scroll"><table id="ht"></table></div></details>
+</div></section>
+
+<footer><div class="w" id="foot"></div></footer>
+<script>
+{
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sh=x=>({'n-tv.de':'n-tv','NDR.de':'NDR','DIE ZEIT':'ZEIT','pv magazine Deutschland':'pv magazine','bundesregierung.de':'Bundesregierung','Berliner Zeitung':'Berliner Zeitung'}[x]||x);
+const host=u=>{try{return new URL(u).hostname.replace('www.','')}catch(e){return ''}};
+const fmt=d=>new Date(d+'T12:00:00').toLocaleDateString('de-DE',{day:'numeric',month:'short'});
+const cols={Trustpilot:'var(--s1)',Check24:'var(--s2)',Verivox:'var(--s3)'};
+fetch('data.json').then(r=>r.json()).then(D=>{
+ const O=D.octopus,pos=O.filter(a=>a.pro).length,neg=O.filter(a=>a.con).length,earned=O.filter(a=>!/press release|sponsored/i.test(a.type)).length;
+ const rated=D.reviews.sources.filter(s=>s.score!=null);
+ const avg=(rated.reduce((a,s)=>a+s.score,0)/rated.length).toFixed(1);
+ document.getElementById('stamp').textContent='Management-Dashboard · Octopus Energy Deutschland · Stand '+fmt(D.updated)+' 2026';
+ document.getElementById('head').textContent='Die Sorge um die Gasspeicher prägte die Woche. Die Berichterstattung über Octopus bleibt überwiegend positiv.';
+ document.getElementById('lede').textContent=`Die Gasspeicher sind nur zu rund 45 % gefüllt, und die Dunkelflaute trieb die Strompreise auf Rekordniveau. In den letzten 30 Tagen erwähnten ${O.length} Artikel Octopus Energy Deutschland: ${pos} mit positivem Aspekt, ${neg} mit Kritik, vor allem an Preisspitzen im dynamischen Tarif und den Grenzen von FairPlay.`;
+ document.getElementById('kpis').innerHTML=[[D.market[0].coverage+'+','Artikel zu Gasspeichern diese Woche',1],[O.length,'Octopus-Erwähnungen in 30 Tagen'],[earned,'davon redaktionell (ohne Pressemitteilung/Sponsored)'],[neg,'mit negativen Punkten'],[avg+' ★','Durchschnitt auf '+rated.length+' Portalen']].map(k=>`<div class="kpi${k[2]?' hot':''}"><b>${E(k[0])}</b><span>${E(k[1])}</span></div>`).join('');
+ document.getElementById('msub').textContent='Woche vom '+D.week+'. Sortiert danach, wie viele deutsche Medien über das Thema berichtet haben, mit einem repräsentativen Artikel je Thema, weiteren Quellen und einem Vorschlag, wie Octopus das Thema in der Kommunikation nutzen kann.';
+ const mx=Math.max(...D.market.map(m=>m.coverage));
+ document.getElementById('mk').innerHTML=D.market.map(m=>`<li><div class="rk">${m.rank}</div><div><h3><a href="${E(m.url)}" target="_blank" rel="noopener">${E(m.title)}</a></h3><div class="meta">${E(m.source)} · ${fmt(m.date)}</div><p style="margin:6px 0 0">${E(m.why)}</p><div class="meta" style="margin-top:6px">${m.coverage}+ Artikel zu diesem Thema</div><div class="bar"><i style="width:${m.coverage/mx*100}%"></i></div>${m.comms?`<div class="comms"><b>So kann Octopus das Thema nutzen</b><p><span>Haltung:</span> ${E(m.comms.stance)}</p><p><span>Angebote:</span> ${E(m.comms.services)}</p><p><span>Mögliche Botschaft:</span> ${E(m.comms.message)}</p></div>`:''}${m.alt&&m.alt.length?`<div class="alt"><b>Weitere Quellen:</b> ${m.alt.map(a=>`<a href="${E(a.l)}" target="_blank" rel="noopener" title="${E(a.t)} (${fmt(a.d)})">${E(sh(a.s))}</a>`).join('')}</div>`:''}</div></li>`).join('');
+ document.getElementById('osub').textContent='Alle Artikel, die Octopus Energy im deutschen Markt erwähnen, '+D.octopusWindow+'. Eine Stimmungszelle bleibt leer, wenn der Artikel in dieser Hinsicht neutral ist.';
+ document.getElementById('ob').innerHTML=O.map(a=>`<tr><td class="t"><b>${E(a.title)}</b> <span class="meta">(<a href="${E(a.url)}" target="_blank" rel="noopener">${E(a.source)}</a>) · ${fmt(a.date)}</span><br><span class="tag">${E(a.type)}</span></td><td>${E(a.summary)}</td><td class="p">${a.pro?'+ '+E(a.pro):''}</td><td class="n">${a.con?'− '+E(a.con):''}</td></tr>`).join('');
+ const H=D.reviews.history,first=H[0];
+ document.getElementById('tiles').innerHTML=D.reviews.sources.map(s=>{
+  const past=H.filter(r=>r[s.name]!=null&&r.date<D.updated);const old=past.length?past[0][s.name]:null;const od=past.length?past[0].date:null;
+  const d=s.score!=null&&old!=null?(s.score-old):null;
+  const ch=d==null?(s.score!=null?'Noch kein 6-Monats-Vergleich':''):(d>0?'+':d<0?'−':'±')+Math.abs(d).toFixed(3).replace(/0+$/,'').replace(/\.$/,'').replace('.',',')+' ggü. '+fmt(od);
+  return `<div class="tile"><div class="meta">${cols[s.name]?`<span class="sw" style="background:${cols[s.name]}"></span>`:''}<a href="${E(s.url)}" target="_blank" rel="noopener">${E(s.name)}</a></div><b>${s.score!=null?s.score.toFixed(1).replace('.',',')+' ★':'—'}</b><div class="d">${s.count?s.count.toLocaleString('de-DE')+' Bewertungen':''}${s.note?(s.count?' · ':'')+E(s.note):''}</div><div class="d">${E(ch)}</div></div>`}).join('');
+ const names=Object.keys(cols);
+ document.getElementById('lg').innerHTML=names.map(n=>`<span><i style="background:${cols[n]}"></i>${n}</span>`).join('');
+ document.getElementById('hnote').textContent=(D.reviews.historyNote||'').replace(' Download the data: exports/customer_feedback_scores.xlsx.','');
+ document.getElementById('ht').innerHTML='<tr><th>Datum</th>'+names.map(n=>`<th>${n}</th>`).join('')+'</tr>'+H.map(r=>`<tr><td>${fmt(r.date)}</td>${names.map(n=>`<td>${r[n]??'—'}</td>`).join('')}</tr>`).join('');
+ const svg=document.getElementById('ch'),tip=document.getElementById('tip');
+ const draw=()=>{const W=svg.clientWidth,Ht=280,L=40,R=90,T=14,B=30,lo=4.0,hi=5.0;
+  const t0=new Date(H[0].date),t1=new Date(H[H.length-1].date),span=Math.max(t1-t0,1);
+  const x=d=>H.length>1?L+(new Date(d)-t0)/span*(W-L-R):L+(W-L-R)/2,y=v=>T+(hi-v)/(hi-lo)*(Ht-T-B);
+  let s='';for(let v=lo;v<=hi+.001;v+=.25)s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${v.toFixed(2).replace(/0$/,'')}</text>`;
+  H.forEach(r=>s+=`<text x="${x(r.date)}" y="${Ht-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${fmt(r.date)}</text>`);
+  const ends=[];names.forEach(n=>{const pts=H.filter(r=>r[n]!=null).map(r=>[x(r.date),y(r[n])]);if(!pts.length)return;
+   if(pts.length>1)s+=`<polyline fill="none" stroke="${cols[n]}" stroke-width="2" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
+   pts.forEach(p=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="${cols[n]}" stroke="var(--bg)" stroke-width="2"/>`);
+   ends.push([n,pts[pts.length-1][1]])});
+  ends.sort((a,b)=>a[1]-b[1]);for(let i=1;i<ends.length;i++)if(ends[i][1]-ends[i-1][1]<15)ends[i][1]=ends[i-1][1]+15;
+  const lx=H.length>1?W-R+10:x(H[0].date)+12;
+  ends.forEach(e=>s+=`<text x="${lx}" y="${e[1]+4}" font-size="13" fill="var(--ink)">${e[0]}</text>`);
+  s+=`<rect id="hit" x="${L}" y="${T}" width="${W-L-R}" height="${Ht-T-B}" fill="transparent"/><line id="xh" y1="${T}" y2="${Ht-B}" stroke="var(--mute)" stroke-dasharray="3 3" visibility="hidden"/>`;
+  svg.innerHTML=s;
+  const hit=svg.querySelector('#hit'),xh=svg.querySelector('#xh');
+  hit.addEventListener('mousemove',ev=>{const bx=svg.getBoundingClientRect(),mxp=ev.clientX-bx.left;let best=H[0];H.forEach(r=>{if(Math.abs(x(r.date)-mxp)<Math.abs(x(best.date)-mxp))best=r});
+   xh.setAttribute('x1',x(best.date));xh.setAttribute('x2',x(best.date));xh.setAttribute('visibility','visible');
+   tip.style.display='block';tip.textContent=fmt(best.date)+' · '+names.map(n=>n+' '+(best[n]??'—')).join(' · ');
+   tip.style.left=Math.min(x(best.date)+10,W-tip.offsetWidth)+'px';tip.style.top='10px'});
+  hit.addEventListener('mouseleave',()=>{tip.style.display='none';xh.setAttribute('visibility','hidden')});
+ };
+ const ro=new ResizeObserver(draw);ro.observe(svg);
+
+ const S=D.social;
+ if(S){
+  document.getElementById('ssub').textContent=`${S.li.posts+S.fb.posts} deutschsprachige Beiträge, die Octopus erwähnen, getrennt nach Plattform. Auf LinkedIn sprechen vor allem Octopus selbst und die Fachwelt, auf Facebook vor allem Kund*innen.`;
+  const col=v=>{const a=v<0?[229,72,77]:[242,201,76],b=v<0?[242,201,76]:[46,158,91],t=v<0?v+1:v;return `rgb(${a.map((x,i)=>Math.round(x+(b[i]-x)*t)).join(',')})`};
+  const mk=(tm,TT)=>()=>{const W=tm.clientWidth,Hh=tm.clientHeight,items=TT.filter(t=>t.engagement>0).map(t=>({...t,v:t.engagement}));
+   const tot=items.reduce((a,b)=>a+b.v,0);items.forEach(i=>i.a=i.v/tot*W*Hh);
+   const out=[];let x=0,y=0,w=W,h=Hh,row=[],rest=items.slice();
+   const worst=(r,s)=>{const sum=r.reduce((a,b)=>a+b.a,0);return Math.max(...r.map(i=>Math.max(s*s*i.a/(sum*sum),sum*sum/(s*s*i.a))))};
+   const place=r=>{const sum=r.reduce((a,b)=>a+b.a,0);if(w>=h){const cw=sum/h;let cy=y;r.forEach(i=>{const ch=i.a/cw;out.push([i,x,cy,cw,ch]);cy+=ch});x+=cw;w-=cw}else{const rh=sum/w;let cx=x;r.forEach(i=>{const cw=i.a/rh;out.push([i,cx,y,cw,rh]);cx+=cw});y+=rh;h-=rh}};
+   while(rest.length){const it=rest[0],s=Math.min(w,h);if(!row.length||worst(row.concat(it),s)<=worst(row,s)){row.push(it);rest.shift()}else{place(row);row=[]}}
+   if(row.length)place(row);
+   tm.innerHTML=out.map(([i,l,t,ww,hh])=>{const big=ww>170&&hh>100;return `<div style="left:${l}px;top:${t}px;width:${ww}px;height:${hh}px;background:${col(i.sentiment)}" title="${E(i.topic)}: ${i.posts} Beiträge, Engagement ${i.engagement}, Stimmung ${i.sentiment>0?'+':''}${i.sentiment}"><b>${E(i.topic)}</b>${ww>90&&hh>50?`${i.posts} Beiträge · ${i.engagement.toLocaleString('de-DE')} Interaktionen`:''}${big&&i.example?`<br>Stimmung ${i.sentiment>0?'+':''}${i.sentiment.toFixed(2).replace('.',',')}<br><span style="opacity:.85">z. B. ${E(i.example||'')}</span>`:''}</div>`}).join('')};
+  for(const [id,k] of [['tmli','li'],['tmfb','fb']]){const el=document.getElementById(id);const f=mk(el,S[k].topics);new ResizeObserver(f).observe(el)}
+  document.getElementById('lim').textContent=S.li.posts+' Beiträge, letzte 3 Monate';document.getElementById('fbm').textContent=S.fb.posts+' Beiträge ('+S.fb.group+' aus der Octopus-Community-Gruppe, '+S.fb.search+' über die Facebook-Suche)';
+  document.getElementById('meth').innerHTML=S.method.map(m=>`<dt>${E(m[0])}</dt><dd>${E(m[1])}</dd>`).join('');
+
+  document.getElementById('stab').innerHTML='<tr><th>Plattform</th><th>Thema</th><th>Beiträge</th><th>Engagement</th><th>Stimmung</th><th>+ Beiträge</th><th>− Beiträge</th></tr>'+[...S.li.topics.map(t=>({...t,p:'LinkedIn'})),...S.fb.topics.map(t=>({...t,p:'Facebook'}))].map(t=>`<tr><td>${t.p}</td><td>${E(t.topic)}</td><td>${t.posts}</td><td>${t.engagement}</td><td>${t.sentiment>0?'+':''}${t.sentiment.toFixed(2)}</td><td>${t.pos}</td><td>${t.neg}</td></tr>`).join('');
+ }
+ document.getElementById('foot').innerHTML='Quellen: Google News RSS (deutsche Ausgabe), Verlagsseiten, LinkedIn-Suche, Facebook (Community-Gruppe und Beitragssuche), Trustpilot, Check24, Verivox und Google Maps. Excel-Dateien: exports/social_media_topics.xlsx und exports/customer_feedback_scores.xlsx. Artikel hinter einer Paywall sind anhand des öffentlichen Teasers zusammengefasst. Zusammenfassungen, Stimmungen und Kommunikationsvorschläge hat Claude erstellt; bitte stichprobenartig prüfen. Die Kommunikationsvorschläge beruhen auf öffentlichen Aussagen von Octopus und sind keine offiziellen Positionen. Links über news.google.com leiten zur jeweiligen Quelle weiter.';
+}).catch(e=>{document.getElementById('head').textContent='data.json konnte nicht geladen werden'});
+}
+</script>
+</body></html>
