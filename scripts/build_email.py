@@ -124,9 +124,32 @@ parts.append(h2("Social Media: Themen und Stimmung",
 parts.append(topic_table(f'LinkedIn · {S["li"]["posts"]} Beiträge', S["li"]))
 parts.append(topic_table(f'Facebook · {S["fb"]["posts"]} Beiträge', S["fb"]))
 
+# 5. Weitere Unternehmen (Unternehmensauswahl im Dashboard)
+BRANDS = {"1komma5": "#141414", "enpal": "#0a1f44", "tibber": "#0b1f3a"}
+ACCENTS = {"1komma5": "#2ed3b0", "enpal": "#ffd400", "tibber": "#23b0e6"}
+for cid, C in (D.get("companies") or {}).items():
+    bg, acc = BRANDS.get(cid, BRAND), ACCENTS.get(cid, "#f050f8")
+    rv = " · ".join(f'{E(r["name"])} {num(r["score"])} ({num(r["count"],0)} Bewertungen)' for r in C["reviews"]["sources"] if r.get("score") is not None)
+    parts.append(f'<tr><td style="padding:30px 0 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:{bg};border-left:6px solid {acc};padding:14px 16px;{F}color:#fff">'
+                 f'<div style="font-size:18px;font-weight:bold">{E(C["name"])}</div><div style="font-size:13px;padding-top:4px;line-height:1.45">{E(C.get("headline"))}</div>'
+                 f'<div style="font-size:12px;opacity:.85;padding-top:4px">{rv}</div></td></tr></table></td></tr>')
+    parts.append(f'<tr><td style="padding:8px 0;{F}font-size:13px;color:{INK};line-height:1.45">{E(C.get("lede"))}</td></tr>')
+    rows = "".join(
+        f'<tr><td style="padding:6px;border-bottom:1px solid {LINE};{F}font-size:12px;color:{INK};vertical-align:top;line-height:1.4">'
+        f'<a href="{E(o["url"])}" style="color:{INK};font-weight:bold;text-decoration:none">{E(o["title"])}</a><br><span style="font-size:11px;color:{MUTED}">{E(o["source"])} · {de_date(o["date"])}</span></td>'
+        f'<td style="padding:6px;border-bottom:1px solid {LINE};{F}font-size:11px;color:#1e7a46;vertical-align:top;width:25%">{E(o.get("pro"))}</td>'
+        f'<td style="padding:6px;border-bottom:1px solid {LINE};{F}font-size:11px;color:#b3261e;vertical-align:top;width:25%">{E(o.get("con"))}</td></tr>'
+        for o in C.get("news", []))
+    parts.append(f'<tr><td><div style="{F}font-size:13px;font-weight:bold;color:{INK};padding:4px 0">In den Medien ({E(C.get("window"))})</div>'
+                 f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table></td></tr>')
+    msgs = "".join(f'<li style="padding:2px 0">{E(m["title"][:70])}{"…" if len(m["title"])>70 else ""}: {E((m.get("commsBy") or {}).get(cid, {}).get("message"))}</li>'
+                   for m in D["market"] if (m.get("commsBy") or {}).get(cid))
+    if msgs:
+        parts.append(f'<tr><td style="padding-top:8px;{F}font-size:12px;color:{INK};line-height:1.45"><b>Mögliche Botschaften zu den Top-5-Themen</b> <span style="color:{MUTED}">(Vorschlag von Claude)</span><ul style="margin:4px 0 0 18px;padding:0">{msgs}</ul></td></tr>')
+
 parts.append(f'<tr><td style="padding:26px 0 8px;{F}font-size:11px;color:{MUTED};line-height:1.5">'
              "Zusammenfassungen, Stimmungen und Kommunikationsvorschläge hat Claude erstellt; bitte stichprobenartig prüfen. "
-             "Die Kommunikationsvorschläge sind keine offiziellen Positionen von Octopus. "
+             "Die Kommunikationsvorschläge sind keine offiziellen Positionen der Unternehmen. "
              "Rohdaten als Excel im Repo energy-news-tracker unter exports/.</td></tr>")
 
 doc = ('<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
