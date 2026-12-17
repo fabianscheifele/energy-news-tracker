@@ -4,23 +4,23 @@
 <meta name="claude:search" content="Wöchentliches Management-Dashboard für neue Energieanbieter in Deutschland mit Auswahlknöpfen je Unternehmen: die fünf wichtigsten Energiemarkt-Themen der Woche mit weiteren Quellen und Kommunikationsansätzen, alle Artikel über das Unternehmen mit Zusammenfassung und Plus-/Minus-Spalten, Social-Media-Themen als Treemap und Kundenbewertungen mit Verlauf. Auch Pressespiegel, Medienmonitor oder News- und Stimmungs-Tracker genannt.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0a24);--ink:light-dark(#140a2e,#f2eefc);--mute:light-dark(#5b5470,#a9a2c2);--line:light-dark(#e6e2f0,#2a2347);--band:#180048;--bandink:#ffffff;--acc:#f050f8;--pos:light-dark(#0a7a3a,#4fd486);--neg:light-dark(#c0283a,#ff7a88);--card:light-dark(#f7f5fc,#18123a);--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0a24);--ink:light-dark(#140a2e,#f2eefc);--mute:light-dark(#5b5470,#a9a2c2);--line:light-dark(#e6e2f0,#2a2347);--band:#180048;--bandsub:#cfc4ff;--bandtxt:#e4dcff;--onacc:#180048;--acct:#f050f8;--bandink:#ffffff;--acc:#f050f8;--pos:light-dark(#0a7a3a,#4fd486);--neg:light-dark(#c0283a,#ff7a88);--card:light-dark(#f7f5fc,#18123a);--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 .w{max-width:1240px;margin:0 auto;padding:0 20px}
 header{background:var(--band);color:var(--bandink);padding:28px 0 36px}
-header small{color:#cfc4ff}
+header small{color:var(--bandsub)}
 h1{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:10px 0 14px;font-weight:800;max-width:24ch}
-header p{max-width:70ch;margin:0;color:#e4dcff}
-.pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px}.pick span{font-size:14px;color:#cfc4ff;margin-right:4px}.pick button{font:inherit;font-size:15px;font-weight:600;min-height:40px;padding:6px 14px;border-radius:20px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer}.pick button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#180048}.pick button:hover{border-color:#fff}.share{margin-left:auto}.share button{border-style:dashed}
+header p{max-width:70ch;margin:0;color:var(--bandtxt)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px}.pick span{font-size:14px;color:var(--bandsub);margin-right:4px}.pick button{font:inherit;font-size:15px;font-weight:600;min-height:40px;padding:6px 14px;border-radius:20px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer}.pick button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--onacc)}.pick button:hover{border-color:#fff}.share{margin-left:auto}.share button{border-style:dashed}
 .empty{background:var(--card);border-radius:10px;padding:16px 18px;color:var(--mute)}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
 .kpi{background:rgba(255,255,255,.08);border-radius:10px;padding:14px 16px}
 .kpi b{display:block;font-size:34px;line-height:1.1;font-weight:800}
-.kpi span{font-size:14px;color:#e4dcff}
-.kpi.hot{background:var(--acc);color:#180048}.kpi.hot span{color:#180048}
+.kpi span{font-size:14px;color:var(--bandtxt)}
+.kpi.hot{background:var(--acc);color:var(--onacc)}.kpi.hot span{color:var(--onacc)}
 nav.scroll{display:flex;gap:18px;white-space:nowrap;padding:12px 20px;max-width:1240px;margin:0 auto;font-weight:600}
 nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 section{padding:34px 0;border-top:1px solid var(--line)}
@@ -28,7 +28,7 @@ h2{font-size:28px;line-height:1.15;margin:0 0 6px}
 .sub{color:var(--mute);margin:0 0 20px;font-size:15px}
 ol.mk{list-style:none;padding:0;margin:0;display:grid;gap:12px}
 ol.mk li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;background:var(--card);border-radius:10px;padding:16px}
-.rk{font-size:30px;font-weight:800;color:var(--acc);line-height:1}
+.rk{font-size:30px;font-weight:800;color:var(--acct);line-height:1}
 .mk h3{margin:0 0 4px;font-size:17px;line-height:1.35}
 .meta{font-size:14px;color:var(--mute)}
 .bar{height:6px;background:var(--line);border-radius:3px;margin-top:8px;max-width:260px}.bar i{display:block;height:100%;background:var(--acc);border-radius:3px}
@@ -115,6 +115,12 @@ const sh=x=>({'n-tv.de':'n-tv','NDR.de':'NDR','DIE ZEIT':'ZEIT','pv magazine Deu
 const fmt=d=>new Date(d+'T12:00:00').toLocaleDateString('de-DE',{day:'numeric',month:'short'});
 const $=id=>document.getElementById(id);
 const PAL={Trustpilot:'var(--s1)',Check24:'var(--s2)',Verivox:'var(--s3)'};
+ // Markenfarben je Unternehmen (von den Websites abgeleitet, Näherungswerte)
+ const THEME={
+  octopus:{band:'#180048',bandsub:'#cfc4ff',bandtxt:'#e4dcff',acc:'#f050f8',acct:'#f050f8',onacc:'#180048',s1:'light-dark(#257de0,#338ced)'},
+  '1komma5':{band:'#141414',bandsub:'#9be8d6',bandtxt:'#e6e6e6',acc:'#2ed3b0',acct:'light-dark(#6a1fb0,#b27cf0)',onacc:'#141414',s1:'light-dark(#6a1fb0,#b27cf0)'},
+  enpal:{band:'#0a1f44',bandsub:'#ffe27a',bandtxt:'#dfe6f3',acc:'#ffd400',acct:'light-dark(#8a6d00,#ffd400)',onacc:'#0a1f44',s1:'light-dark(#0a1f44,#ffd400)'},
+  tibber:{band:'#0b1f3a',bandsub:'#9fdcf5',bandtxt:'#dbe8f5',acc:'#23b0e6',acct:'light-dark(#0a7fb0,#23b0e6)',onacc:'#0b1f3a',s1:'light-dark(#0a7fb0,#23b0e6)'}};
 (window.DASHBOARD_DATA?Promise.resolve(window.DASHBOARD_DATA):fetch('data.json').then(r=>r.json())).then(D=>{
  // Unternehmen: Octopus nutzt die bisherigen Felder, weitere kommen aus D.companies
  const O=D.octopus,opos=O.filter(a=>a.pro).length,oneg=O.filter(a=>a.con).length;
@@ -177,6 +183,7 @@ const PAL={Trustpilot:'var(--s1)',Check24:'var(--s2)',Verivox:'var(--s3)'};
 
  const render=()=>{
   const C=CO[cur],N=C.news,pos=N.filter(a=>a.pro).length,neg=N.filter(a=>a.con).length,earned=N.filter(a=>!/press release|pressemitteilung|sponsored|unternehmensmeldung|unternehmensumfrage/i.test(a.type)).length;
+  const T=THEME[cur]||THEME.octopus,rs=document.documentElement.style;for(const [k,v] of Object.entries(T))rs.setProperty('--'+k,v);
   pick.querySelectorAll('button[data-k]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===cur));
   document.title=C.name+' · Energie-News-Dashboard';
   const rated=C.reviews.sources.filter(s=>s.score!=null);
