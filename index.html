@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Energie-News-Dashboard für neue Energieanbieter</title>
-<meta name="claude:search" content="Wöchentliches Nachrichten- und Feedback-Dashboard für neue Energieanbieter in Deutschland mit Auswahlknöpfen je Unternehmen: die fünf wichtigsten Energiemarkt-Themen der Woche mit weiteren Quellen und Kommunikationsansätzen, alle Artikel über das Unternehmen mit Zusammenfassung und Plus-/Minus-Spalten, Social-Media-Themen als Treemap und Kundenbewertungen mit Verlauf. Auch Pressespiegel, Medienmonitor oder News- und Stimmungs-Tracker genannt.">
+<title>Nachrichten und Feedback-Dashboard</title>
+<meta name="claude:search" content="Wöchentliches Nachrichten und Feedback-Dashboard für neue Energieanbieter in Deutschland mit Auswahlknöpfen je Unternehmen: die fünf wichtigsten Energiemarkt-Themen der Woche mit weiteren Quellen und Kommunikationsansätzen, alle Artikel über das Unternehmen mit Zusammenfassung und Plus-/Minus-Spalten, Social-Media-Themen als Treemap und Kundenbewertungen mit Verlauf. Auch Pressespiegel, Medienmonitor oder News- und Stimmungs-Tracker genannt.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0a24);--ink:light-dark(#140a2e,#f2eefc);--mute:light-dark(#5b5470,#a9a2c2);--line:light-dark(#e6e2f0,#2a2347);--band:#180048;--bandsub:#cfc4ff;--bandtxt:#e4dcff;--onacc:#180048;--acct:#f050f8;--bandink:#ffffff;--acc:#f050f8;--pos:light-dark(#0a7a3a,#4fd486);--neg:light-dark(#c0283a,#ff7a88);--card:light-dark(#f7f5fc,#18123a);--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888)}
@@ -185,7 +185,7 @@ const PAL={Trustpilot:'var(--s1)',Check24:'var(--s2)',Verivox:'var(--s3)'};
   const C=CO[cur],N=C.news,pos=N.filter(a=>a.pro).length,neg=N.filter(a=>a.con).length,earned=N.filter(a=>!/press release|pressemitteilung|sponsored|unternehmensmeldung|unternehmensumfrage/i.test(a.type)).length;
   const T=THEME[cur]||THEME.octopus,rs=document.documentElement.style;for(const [k,v] of Object.entries(T))rs.setProperty('--'+k,v);
   pick.querySelectorAll('button[data-k]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===cur));
-  document.title=C.name+' · Energie-News-Dashboard';
+  document.title=C.name+' · Nachrichten und Feedback-Dashboard';
   const rated=C.reviews.sources.filter(s=>s.score!=null);
   const avg=rated.length?(rated.reduce((a,s)=>a+s.score,0)/rated.length).toFixed(1).replace('.',','):'—';
   $('stamp').textContent='Nachrichten und Feedback-Dashboard · '+C.name+' · Stand '+fmt(D.updated)+' 2026';
