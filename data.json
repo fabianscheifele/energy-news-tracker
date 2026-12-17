@@ -808,6 +808,108 @@
      }
     ],
     "historyNote": "Erste Messung am 17. Dezember 2026. Der wöchentliche Lauf ergänzt den Verlauf; ein Vergleich mit vor sechs Monaten ist erst nach und nach möglich. Check24 und Verivox führen 1KOMMA5° nicht als Stromanbieter."
+   },
+   "social": {
+    "li": {
+     "posts": 49,
+     "window": "2.–17. Dezember 2026",
+     "topics": [
+      {
+       "topic": "Organisationskultur, Karriere und Abschiede",
+       "posts": 11,
+       "engagement": 198,
+       "sentiment": 0.82,
+       "pos": 10,
+       "neg": 0,
+       "example": "Ein Jahr und 1komma5 Monate: Abschiedspost eines Event-Managers",
+       "tid": 1
+      },
+      {
+       "topic": "Events, Netzwerk und Führungspersonen",
+       "posts": 11,
+       "engagement": 502,
+       "sentiment": 0.45,
+       "pos": 7,
+       "neg": 0,
+       "example": "Panel im Münchner Showroom mit Stadtwerken München und Octopus",
+       "tid": 2
+      },
+      {
+       "topic": "Klage gegen Gaskraftwerks-Beihilfen",
+       "posts": 4,
+       "engagement": 376,
+       "sentiment": 0.6,
+       "pos": 3,
+       "neg": 0,
+       "example": "Gründerszene: Hamburger Start-up klagt in Luxemburg gegen 35,2 Mrd. €",
+       "tid": 3
+      },
+      {
+       "topic": "Handwerk, Installation und Partner",
+       "posts": 10,
+       "engagement": 274,
+       "sentiment": 0.7,
+       "pos": 8,
+       "neg": 0,
+       "example": "Mitarbeiterin stoppt Baustelle wegen Arbeitssicherheit",
+       "tid": 4
+      },
+      {
+       "topic": "Strompreisspitzen und dynamischer Tarif",
+       "posts": 6,
+       "engagement": 249,
+       "sentiment": -0.33,
+       "pos": 1,
+       "neg": 3,
+       "example": "Kunde kündigt dynamischen Tarif nach 46 ct/kWh im November",
+       "tid": 5
+      },
+      {
+       "topic": "Kundenbeschwerde zu Heizungseinbau",
+       "posts": 1,
+       "engagement": 91,
+       "sentiment": -1.0,
+       "pos": 0,
+       "neg": 1,
+       "example": "\"Jetzt muss ich mich mal auskotzen\": Ärger über neue Heizung",
+       "tid": 6
+      },
+      {
+       "topic": "Energiepolitik: EEG, Netzentgelte, Wärmepumpen-Stimmung",
+       "posts": 6,
+       "engagement": 17,
+       "sentiment": 0.5,
+       "pos": 3,
+       "neg": 0,
+       "example": "Ende der Einspeisevergütung: Direktvermarktung wird Standard",
+       "tid": 7
+      }
+     ]
+    },
+    "fb": null,
+    "method": [
+     [
+      "Quelle",
+      "LinkedIn-Inhaltssuche nach „1KOMMA5“, sortiert nach Datum, mit Fabians LinkedIn-Zugang im Browser der Claude-App, am 17. Dezember 2026."
+     ],
+     [
+      "Auswahl",
+      "Nur deutschsprachige Beiträge, die das Unternehmen im Text nennen; Beiträge ohne Bezug (z. B. reine Namensnennung in fremden Themen) aussortiert. Zeitraum rund zwei Wochen, weil das Volumen deutlich höher ist als bei Octopus."
+     ],
+     [
+      "Themen und Stimmung",
+      "Von Claude manuell zu Themen gruppiert. Stimmung je Beitrag gegenüber dem Unternehmen: +1 positiv, 0 neutral, −1 negativ; je Thema der Durchschnitt."
+     ],
+     [
+      "Engagement",
+      "Summe aus Reaktionen, Kommentaren und Reposts, wie in der Suchansicht angezeigt; einzelne Werte können fehlen."
+     ],
+     [
+      "Facebook",
+      "Noch nicht erhoben. LinkedIn hat die Suche nach mehreren Abfragen vorübergehend pausiert; Facebook folgt in einem späteren, langsameren Lauf."
+     ]
+    ],
+    "intro": "49 deutschsprachige LinkedIn-Beiträge über 1KOMMA5° aus den letzten zwei Wochen. Facebook folgt."
    }
   },
   "enpal": {
@@ -886,6 +988,98 @@
      }
     ],
     "historyNote": "Erste Messung am 17. Dezember 2026. Der wöchentliche Lauf ergänzt den Verlauf. Laut Trustpilot loben Kund*innen Montage und Bauleitung, kritisieren aber Erreichbarkeit und Dauer."
+   },
+   "social": {
+    "li": {
+     "posts": 27,
+     "window": "2.–17. Dezember 2026",
+     "topics": [
+      {
+       "topic": "Vertrieb, Beförderungen und Karriere",
+       "posts": 8,
+       "engagement": 356,
+       "sentiment": 0.9,
+       "pos": 8,
+       "neg": 0,
+       "example": "Beförderung zum Senior Field Sales Manager",
+       "tid": 1
+      },
+      {
+       "topic": "EEG, Einspeisevergütung und Software",
+       "posts": 5,
+       "engagement": 139,
+       "sentiment": 0.5,
+       "pos": 3,
+       "neg": 0,
+       "example": "Enpal: \"Der EEG-Beschluss ist durch\", mehr Mut zu Innovation gewünscht",
+       "tid": 2
+      },
+      {
+       "topic": "Wettbewerb und Handwerk",
+       "posts": 3,
+       "engagement": 113,
+       "sentiment": 0.2,
+       "pos": 1,
+       "neg": 0,
+       "example": "Ex-Enpal-Gründer gewinnen L-Booster für Handwerks-Start-up",
+       "tid": 3
+      },
+      {
+       "topic": "Werbung und Markenpräsenz",
+       "posts": 6,
+       "engagement": 108,
+       "sentiment": 0.15,
+       "pos": 2,
+       "neg": 1,
+       "example": "Warum bewirbt Enpal auch Dachsanierungen? (Ads-Analyse)",
+       "tid": 4
+      },
+      {
+       "topic": "Standort Ägypten und Qualifizierung",
+       "posts": 3,
+       "engagement": 78,
+       "sentiment": 0.55,
+       "pos": 2,
+       "neg": 0,
+       "example": "pv magazine: 500 Beschäftigte in Ägypten, Programm mit der GIZ",
+       "tid": 5
+      },
+      {
+       "topic": "Wärmepumpen-Förderung und Kundenanfragen",
+       "posts": 2,
+       "engagement": 31,
+       "sentiment": 0.3,
+       "pos": 1,
+       "neg": 0,
+       "example": "KfW-Bonus sinkt ab Februar 2027: jetzt Förderung sichern",
+       "tid": 6
+      }
+     ]
+    },
+    "fb": null,
+    "method": [
+     [
+      "Quelle",
+      "LinkedIn-Inhaltssuche nach „Enpal“, sortiert nach Datum, mit Fabians LinkedIn-Zugang im Browser der Claude-App, am 17. Dezember 2026."
+     ],
+     [
+      "Auswahl",
+      "Nur deutschsprachige Beiträge, die das Unternehmen im Text nennen; Beiträge ohne Bezug (z. B. reine Namensnennung in fremden Themen) aussortiert. Zeitraum rund zwei Wochen, weil das Volumen deutlich höher ist als bei Octopus."
+     ],
+     [
+      "Themen und Stimmung",
+      "Von Claude manuell zu Themen gruppiert. Stimmung je Beitrag gegenüber dem Unternehmen: +1 positiv, 0 neutral, −1 negativ; je Thema der Durchschnitt."
+     ],
+     [
+      "Engagement",
+      "Summe aus Reaktionen, Kommentaren und Reposts, wie in der Suchansicht angezeigt; einzelne Werte können fehlen."
+     ],
+     [
+      "Facebook",
+      "Noch nicht erhoben. LinkedIn hat die Suche nach mehreren Abfragen vorübergehend pausiert; Facebook folgt in einem späteren, langsameren Lauf."
+     ]
+    ],
+    "intro": "27 deutschsprachige LinkedIn-Beiträge über Enpal aus den letzten zwei Wochen. Facebook folgt."
    }
   },
   "tibber": {

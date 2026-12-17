@@ -90,7 +90,7 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}
 <h2 id="sh">Worüber auf Social Media über Octopus gesprochen wird</h2>
 <p class="sub" id="ssub"></p>
 <div id="socbody"><div class="tms"><div><h3 class="pl">LinkedIn <span class="meta" id="lim"></span></h3><div class="tm" id="tmli" role="img" aria-label="Treemap LinkedIn-Themen"></div></div><div><h3 class="pl">Facebook <span class="meta" id="fbm"></span></h3><div class="tm" id="tmfb" role="img" aria-label="Treemap Facebook-Themen"></div></div></div>
-<div class="scale"><span>Negativ</span><i></i><span>Positiv</span><span class="meta">Die Größe zeigt das Engagement (Reaktionen, Kommentare, Reposts), die Farbe die durchschnittliche Stimmung gegenüber Octopus.</span></div>
+<div class="scale"><span>Negativ</span><i></i><span>Positiv</span><span class="meta">Die Größe zeigt das Engagement (Reaktionen, Kommentare, Reposts), die Farbe die durchschnittliche Stimmung gegenüber dem Unternehmen.</span></div>
 <div class="method"><h3>So werden die Daten gesammelt</h3><dl id="meth"></dl></div>
 <details><summary>Themendaten als Tabelle anzeigen</summary><div class="scroll"><table id="stab"></table></div></details></div>
 <p class="empty" id="socempty" hidden></p>
@@ -171,7 +171,7 @@ const PAL={Trustpilot:'var(--s1)',Check24:'var(--s2)',Verivox:'var(--s3)'};
  // Treemaps
  const col=v=>{const a=v<0?[229,72,77]:[242,201,76],b=v<0?[242,201,76]:[46,158,91],t=v<0?v+1:v;return `rgb(${a.map((x,i)=>Math.round(x+(b[i]-x)*t)).join(',')})`};
  const tmData={tmli:[],tmfb:[]};
- const mk=tm=>()=>{const TT=tmData[tm.id];if(!TT.length){tm.innerHTML='';return}const W=tm.clientWidth,Hh=tm.clientHeight,items=TT.filter(t=>t.engagement>0).map(t=>({...t,v:t.engagement}));
+ const mk=tm=>()=>{const TT=tmData[tm.id];if(!TT.length){tm.innerHTML=tm.dataset.empty?`<p class="empty" style="position:static">${E(tm.dataset.empty)}</p>`:'';return}const W=tm.clientWidth,Hh=tm.clientHeight,items=TT.filter(t=>t.engagement>0).map(t=>({...t,v:t.engagement}));
    const tot=items.reduce((a,b)=>a+b.v,0);items.forEach(i=>i.a=i.v/tot*W*Hh);
    const out=[];let x=0,y=0,w=W,h=Hh,row=[],rest=items.slice();
    const worst=(r,s)=>{const sum=r.reduce((a,b)=>a+b.a,0);return Math.max(...r.map(i=>Math.max(s*s*i.a/(sum*sum),sum*sum/(s*s*i.a))))};
@@ -209,13 +209,15 @@ const PAL={Trustpilot:'var(--s1)',Check24:'var(--s2)',Verivox:'var(--s3)'};
   // Social
   const S=C.social;$('sh').textContent='Worüber auf Social Media über '+C.short+' gesprochen wird';
   $('socbody').hidden=!S;$('socempty').hidden=!!S;
-  if(!S){$('ssub').textContent='';$('socempty').textContent='Für '+C.name+' gibt es noch keine Social-Media-Auswertung. Sie braucht einen angemeldeten LinkedIn- und Facebook-Zugang und wird bisher nur für Octopus erstellt.';tmData.tmli=[];tmData.tmfb=[]}
+  if(!S){$('ssub').textContent='';$('socempty').textContent='Für '+C.name+' gibt es noch keine Social-Media-Auswertung.';tmData.tmli=[];tmData.tmfb=[]}
   else{
-   $('ssub').textContent=`${S.li.posts+S.fb.posts} deutschsprachige Beiträge, die ${C.short} erwähnen, getrennt nach Plattform. Auf LinkedIn sprechen vor allem das Unternehmen selbst und die Fachwelt, auf Facebook vor allem Kund*innen.`;
-   tmData.tmli=S.li.topics;tmData.tmfb=S.fb.topics;
-   $('lim').textContent=S.li.posts+' Beiträge, letzte 3 Monate';$('fbm').textContent=S.fb.posts+' Beiträge ('+S.fb.group+' aus der Community-Gruppe, '+S.fb.search+' über die Facebook-Suche)';
+   const li=S.li,fb=S.fb,tot=(li?li.posts:0)+(fb?fb.posts:0);
+   $('ssub').textContent=S.intro||`${tot} deutschsprachige Beiträge, die ${C.short} erwähnen, getrennt nach Plattform. Auf LinkedIn sprechen vor allem das Unternehmen selbst und die Fachwelt, auf Facebook vor allem Kund*innen.`;
+   tmData.tmli=li?li.topics:[];tmData.tmfb=fb?fb.topics:[];
+   $('tmli').dataset.empty=li?'':'Noch keine LinkedIn-Auswertung für '+C.short+'.';$('tmfb').dataset.empty=fb?'':'Noch keine Facebook-Auswertung für '+C.short+'.';
+   $('lim').textContent=li?li.posts+' Beiträge, '+(li.window||'letzte 3 Monate'):'';$('fbm').textContent=fb?(fb.group!=null?fb.posts+' Beiträge ('+fb.group+' aus der Community-Gruppe, '+fb.search+' über die Facebook-Suche)':fb.posts+' Beiträge, '+(fb.window||'')):'';
    $('meth').innerHTML=S.method.map(m=>`<dt>${E(m[0])}</dt><dd>${E(m[1])}</dd>`).join('');
-   $('stab').innerHTML='<tr><th>Plattform</th><th>Thema</th><th>Beiträge</th><th>Engagement</th><th>Stimmung</th><th>+ Beiträge</th><th>− Beiträge</th></tr>'+[...S.li.topics.map(t=>({...t,p:'LinkedIn'})),...S.fb.topics.map(t=>({...t,p:'Facebook'}))].map(t=>`<tr><td>${t.p}</td><td>${E(t.topic)}</td><td>${t.posts}</td><td>${t.engagement}</td><td>${t.sentiment>0?'+':''}${t.sentiment.toFixed(2)}</td><td>${t.pos}</td><td>${t.neg}</td></tr>`).join('');
+   $('stab').innerHTML='<tr><th>Plattform</th><th>Thema</th><th>Beiträge</th><th>Engagement</th><th>Stimmung</th><th>+ Beiträge</th><th>− Beiträge</th></tr>'+[...(li?li.topics:[]).map(t=>({...t,p:'LinkedIn'})),...(fb?fb.topics:[]).map(t=>({...t,p:'Facebook'}))].map(t=>`<tr><td>${t.p}</td><td>${E(t.topic)}</td><td>${t.posts}</td><td>${t.engagement}</td><td>${t.sentiment>0?'+':''}${t.sentiment.toFixed(2)}</td><td>${t.pos}</td><td>${t.neg}</td></tr>`).join('');
   }
   tmDraw.tmli();tmDraw.tmfb();
   $('foot').innerHTML='Quellen: Google News RSS (deutsche Ausgabe), Verlagsseiten, Trustpilot'+(cur==='octopus'?', Check24, Verivox, Google Maps, LinkedIn-Suche und Facebook (Community-Gruppe und Beitragssuche)':'')+'. Artikel hinter einer Paywall sind anhand des öffentlichen Teasers zusammengefasst. Zusammenfassungen, Stimmungen und Kommunikationsvorschläge hat Claude erstellt; bitte stichprobenartig prüfen. Die Kommunikationsvorschläge beruhen auf öffentlichen Aussagen von '+E(C.name)+' und sind keine offiziellen Positionen des Unternehmens. Links über news.google.com leiten zur jeweiligen Quelle weiter.';
