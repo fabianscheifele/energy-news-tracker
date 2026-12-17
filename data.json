@@ -47,6 +47,23 @@
     "stance": "Octopus verkauft Gas und ruft trotzdem aktiv zum Sparen auf: Versorgungssicherheit geht vor Absatz.",
     "services": "Winter Workout 2026 (Belohnungen fürs Gassparen, 50.000 € Spende an \"Ein Herz für Rentner\"), Octopus Heat und Wärmepumpen als Weg aus der Gasabhängigkeit.",
     "message": "\"Jede Kilowattstunde, die unsere Kund*innen sparen, bleibt im Speicher. Wir belohnen das, und wir helfen beim Umstieg auf die Wärmepumpe.\""
+   },
+   "commsBy": {
+    "1komma5": {
+     "stance": "Speicher und Wärmepumpen machen Haushalte unabhängiger von knappem Gas.",
+     "services": "Wärmepumpe im Paket mit PV, Speicher und Heartbeat-Energiemanager.",
+     "message": "\"Jeder Haushalt, der mit Sonne, Speicher und Wärmepumpe heizt, entlastet die Gasspeicher dauerhaft.\""
+    },
+    "enpal": {
+     "stance": "Die Wärmepumpe ist der direkte Weg raus aus der Gasabhängigkeit.",
+     "services": "Wärmepumpe zur Miete oder zum Kauf, 30.000 installierte Anlagen als Beleg.",
+     "message": "\"30.000 Haushalte heizen mit Enpal schon ohne Gas. Wir machen den Umstieg planbar.\" Hinweis: Wegen der Kritik an Lockpreisen Gesamtkosten transparent nennen."
+    },
+    "tibber": {
+     "stance": "Mehr Strom statt Gas im Wärmemarkt, gesteuert nach Preis.",
+     "services": "Smart-Home-Steuerung von Wärmepumpen über die App.",
+     "message": "\"Heizen mit Strom, wenn er günstig ist, spart Gas und Geld.\""
+    }
    }
   },
   {
@@ -87,6 +104,23 @@
     "stance": "Flexibilität ist die Antwort auf die Dunkelflaute, nicht Panik. Festpreiskunden sind geschützt, wer flexibel ist, spart.",
     "services": "Intelligent Octopus Go und Octopus Go (günstige Nachtfenster, automatisch gesteuertes Laden), Festpreistarife Relax mit FairPlay.",
     "message": "\"Bei uns entscheiden Sie: Sicherheit mit Festpreis oder Ersparnis mit smarter Steuerung.\" Hinweis: Die Spitzenpreise im dynamischen Tarif wurden in der Presse kritisch erwähnt, deshalb offen erklären, für wen sich welcher Tarif lohnt."
+   },
+   "commsBy": {
+    "1komma5": {
+     "stance": "Dezentrale Flexibilität ist die günstigere Antwort auf die Dunkelflaute als neue fossile Kraftwerke.",
+     "services": "Heartbeat steuert Speicher, Wallbox und Wärmepumpe nach Börsenpreis; dynamischer Stromtarif.",
+     "message": "\"Wer einen Speicher hat, kauft Strom, wenn er billig ist, und nicht bei 1 € pro kWh.\" Hinweis: Passt direkt zur Klage gegen die Gaskraftwerks-Beihilfen."
+    },
+    "enpal": {
+     "stance": "Vernetzte Speicher glätten Preisspitzen, für den Haushalt und das Netz.",
+     "services": "Enpal.One+ Energiemanagement und virtuelles Kraftwerk mit Flexa.",
+     "message": "\"Wenn der Strom an der Börse fast 1 € kostet, liefert Ihr Speicher, und das virtuelle Kraftwerk verdient mit.\""
+    },
+    "tibber": {
+     "stance": "Dynamische Tarife lohnen sich übers Jahr, aber nur mit Steuerung. Offen über Preisspitzen sprechen.",
+     "services": "Stundentarif, Pulse, automatische Steuerung von E-Auto und Wärmepumpe, Preisalarme in der App.",
+     "message": "\"An einzelnen Tagen ist Strom teuer, übers Jahr sparen gesteuerte Haushalte. Unsere App sagt Ihnen, wann.\" Hinweis: Presse und Trustpilot thematisieren die Dezember-Spitzen; Kommunikation muss ehrlich sein."
+    }
    }
   },
   {
@@ -133,6 +167,23 @@
     "stance": "Octopus unterstützt den schnellen Ausbau der Erneuerbaren und fordert, dass Digitalisierung und Flexibilität mitwachsen (Smart Meter Light).",
     "services": "Eigene Windparks wie Gössersdorf, kostenloser Smart-Meter-Einbau über Energy Metering, V2G-Tarife für E-Autos.",
     "message": "\"Mehr Wind und Sonne helfen nur, wenn Haushalte den Strom dann nutzen können, wenn er reichlich da ist. Dafür braucht es smarte Zähler, und die bauen wir ein.\""
+   },
+   "commsBy": {
+    "1komma5": {
+     "stance": "Neue Regeln dürfen Prosumer nicht ausbremsen; Speicher und Eigenverbrauch müssen sich lohnen.",
+     "services": "PV-Komplettpaket mit Speicher, Optimierung des Eigenverbrauchs.",
+     "message": "\"Eine Gebühr auf PV darf nicht die Haushalte treffen, die das Netz mit ihrem Speicher entlasten.\""
+    },
+    "enpal": {
+     "stance": "Kleine PV-Anlagen gehören in den Markt; Bündelung ist der Weg dahin.",
+     "services": "Direktvermarktung über Flexa, PV-Komplettpaket.",
+     "message": "\"Wir bringen kleine Anlagen gemeinsam an den Strommarkt.\" Hinweis: Der Bonus für kleine PV in der Direktvermarktung wird kritisiert; Nutzen fürs Netz belegen, nicht den Bonus betonen."
+    },
+    "tibber": {
+     "stance": "Mehr Wind und Sonne machen Börsenstrom öfter günstig, davon profitieren dynamische Kund*innen.",
+     "services": "Stundentarif, Solar- und Speicher-Integration in der App.",
+     "message": "\"Jede neue Solaranlage macht die Mittagsstunden günstiger, und unsere Kund*innen bekommen das direkt.\""
+    }
    }
   },
   {
@@ -179,6 +230,23 @@
     "stance": "Octopus positioniert sich gegen die \"Treuestrafe\": Bestandskunden sollen nicht mehr zahlen als Neukunden.",
     "services": "FairPlay (Wechselangebot bei sinkenden Preisen), Wechselmonitor 2026 und RWTH-Studie als Belege, einfacher Wechsel mit Empfehlungsbonus.",
     "message": "\"Wer einen Preisbrief bekommt, sollte vergleichen. Bei uns werden Sie für Treue nicht bestraft.\" Hinweis: Auf LinkedIn berichtet ein Influencer über eine Octopus-Preiserhöhung um 29 %; die Botschaft muss dazu passen."
+   },
+   "commsBy": {
+    "1komma5": {
+     "stance": "Eigenerzeugung schützt vor Preiserhöhungen der Versorger.",
+     "services": "PV mit Speicher, dynamischer Tarif für den Reststrom.",
+     "message": "\"Der beste Schutz vor dem nächsten Preisbrief ist Strom vom eigenen Dach.\""
+    },
+    "enpal": {
+     "stance": "Mit eigenem Solarstrom sind Haushalte weniger von Versorgerpreisen abhängig.",
+     "services": "PV mit Speicher, auch ohne Anfangsinvestition (Miete).",
+     "message": "\"Ohne Anzahlung zum eigenen Strom, statt auf den nächsten Preisbrief zu warten.\""
+    },
+    "tibber": {
+     "stance": "Transparente Börsenpreise statt intransparenter Preisbriefe.",
+     "services": "Monatlich kündbarer Stundentarif, Preisanzeige in Echtzeit.",
+     "message": "\"Bei uns gibt es keinen Preisbrief, Sie sehen jeden Tag, was Strom kostet.\""
+    }
    }
   },
   {
@@ -225,6 +293,23 @@
     "stance": "Octopus setzt auf zeitvariable Netzentgelte (§14a, Modul 3), damit flexible Verbraucher von günstigen Netzzeiten profitieren.",
     "services": "Intelligent Octopus Go und Octopus Heat mit Abrechnung der Module 1 und 3, Smart Meter über Energy Metering.",
     "message": "\"Wer Wärmepumpe oder E-Auto flexibel betreibt, soll weniger Netzentgelt zahlen, und wir geben das weiter.\" Hinweis: In der Facebook-Gruppe klagen Kund*innen über verspätete Gutschriften für Modul 1 und 3; diese Prozesse vor einer Kampagne klären."
+   },
+   "commsBy": {
+    "1komma5": {
+     "stance": "Zeitvariable Netzentgelte belohnen gesteuerte Wärmepumpen und Wallboxen.",
+     "services": "Heartbeat-Steuerung nach §14a, Modul 3.",
+     "message": "\"Wir steuern Ihre Geräte so, dass Sie automatisch die günstigen Netzzeiten nutzen.\""
+    },
+    "enpal": {
+     "stance": "Steuerbare Wärmepumpen und Wallboxen sollen von günstigeren Netzentgelten profitieren.",
+     "services": "Enpal.One+ Steuerung, Smart Meter.",
+     "message": "\"Ihre Wärmepumpe läuft dann, wenn das Netz günstig ist, das regelt Enpal.One+.\" Hinweis: Service-Erreichbarkeit ist ein Trustpilot-Kritikpunkt; vor einer Kampagne Kapazität sichern."
+    },
+    "tibber": {
+     "stance": "Zeitvariable Netzentgelte und dynamischer Tarif gehören zusammen.",
+     "services": "Steuerung nach §14a über App und Pulse, E-Auto-Laden zu Hause (eigene Umfrage).",
+     "message": "\"Doppelt sparen: günstige Börsenstunden und günstige Netzzeiten automatisch kombiniert.\""
+    }
    }
   }
  ],
@@ -610,5 +695,286 @@
     "Es ist eine Momentaufnahme vom 14.12.2026. Sichtbar ist nur, was dein Konto sehen darf; private Profile und geschlossene Gruppen ohne Mitgliedschaft fehlen. LinkedIn und Facebook bieten keine Such-API, daher bräuchte eine tägliche Aktualisierung ein Social-Listening-Tool (z. B. Brandwatch, Talkwalker). Mitglieder von Facebook-Gruppen sind in der Excel-Datei anonymisiert."
    ]
   ]
+ },
+ "octopusMeta": {
+  "name": "Octopus Energy Deutschland",
+  "short": "Octopus",
+  "profile": "Ökostromversorger mit Smart-Meter-Einbau, dynamischen und Festpreis-Tarifen"
+ },
+ "companies": {
+  "1komma5": {
+   "name": "1KOMMA5°",
+   "short": "1KOMMA5°",
+   "profile": "Komplettanbieter für Solar, Speicher, Wärmepumpe und Wallbox mit Energiemanager Heartbeat und dynamischem Stromtarif",
+   "window": "18. November – 17. Dezember 2026",
+   "headline": "1KOMMA5° dominiert die Woche mit der Klage gegen die Gaskraftwerks-Beihilfen.",
+   "lede": "Die Klage vor dem EU-Gericht gegen die Genehmigung von rund 35 Mrd. € Beihilfen für neue Gaskraftwerke wurde von Spiegel, WELT, Börsen-Zeitung und der Fachpresse aufgegriffen. Das bringt Reichweite und Profil als Stimme der dezentralen Flexibilität, aber auch den Vorwurf, Versorgungssicherheit zu gefährden.",
+   "news": [
+    {
+     "date": "2026-12-17",
+     "title": "Energiepolitik: Start-up klagt gegen Reiches Gaskraftwerke – 35 Milliarden Euro in Gefahr",
+     "source": "WELT",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOblRuTnRUcE0zYW1PSllVSkZZU3FRMFQxb0xpcm41LWowdzVYTnc0bmk2LTFyYk9ETjNBOGZ6LWxrVG5xNnpBZFowbnpsU1JxLTQ3SGdXNTBycFFLNzZaTHFCZndJek53YzRiWDdQbERHN3VsbFVrREpxNktPUTM5Z0xfYlpwRGo5VEcyLTJqM3dyWUhzMm95R2x3dkdhRE92Y2RLS3NqOEZ4WHFmdExOYTdXV0dxWVh6MVl3dElmZk1XSkhXUXRYVTUyNlp0VmdZa0swc1Mya0tEM2RZbk9YTHF4bThlNFBqVUNSUlV1SExhTVpt?oc=5",
+     "type": "Leitmedium · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "WELT stellt die Klage von 1KOMMA5° als Risiko für die Kraftwerksstrategie von Ministerin Reiche dar: Bei Erfolg stünden Beihilfen von rund 35 Mrd. € für neue Gaskraftwerke infrage.",
+     "pro": "Bundesweite Reichweite; 1KOMMA5° wird als ernstzunehmender Akteur der Energiepolitik wahrgenommen.",
+     "con": "Rahmung als Gefahr für die Versorgungssicherheit (\"35 Milliarden in Gefahr\")."
+    },
+    {
+     "date": "2026-12-15",
+     "title": "Katherina Reiche: 1komma5° klagt gegen Reiches Kraftwerkstrategie",
+     "source": "Spiegel",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWmtmWk5UWGd1SWlRa3MwWDc3UFJkRXFzWWM1c0FPMWZlTm1qV3lRLTR6eDl6elVnYllqSWNJU21haVFBSUQ5ZFk5aFRLRmhjU0RtY3dwU0hUWDRXSzA4VXFPRU94cVlpZmhHNV9HMHJZVUwwQk9lQU1OR1pTTlpFNmhrNFdROHVBY2VXWlZGLWoteFUwS2ZBMGp3WUtSYlpqNFB1TFpTem9XRmpwT3N3MUM2eXNpTndBS3NaaWlyZU9mY0RCWEpEWXg0bTlSUUtNb1pUbHh5VXdtSEZaMkVNNWV5QQ?oc=5",
+     "type": "Leitmedium · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "Der Spiegel berichtet, dass 1KOMMA5° gegen die Kraftwerksstrategie von Wirtschaftsministerin Reiche klagt. Das Unternehmen argumentiert, dass dezentrale Speicher und Flexibilität günstiger seien als neue fossile Kraftwerke.",
+     "pro": "Klare Positionierung als Gegenentwurf zu fossilen Großkraftwerken.",
+     "con": ""
+    },
+    {
+     "date": "2026-12-15",
+     "title": "1Komma5Grad klagt gegen Subventionen für Gaskraftwerke",
+     "source": "Börsen-Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZUZwTHVfcjRSUkdBbXFJNllhRktCcS10c25IdG5UaUN4ck5ZRng4QzZNWFBkZENhcERxcVVKVnhjQ0FrcDB5NGZmb2dFX3RmTjhNeHZhaHJSTnpZTkU2cTZrMW9UTFNzSlVLSFhBdDNVNVlOMjNDeF93ZTROY0IxRDlmbGphd2hOM3I3SldHbnRScDlwTkktbU1WWGVNUE92QzhZZzhFRllSTzQ?oc=5",
+     "type": "Wirtschaftspresse · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "Die Börsen-Zeitung meldet die Klage gegen die Gaskraftwerks-Subventionen. Für Investoren und Kapitalmarkt ist das Thema relevant, weil es die Planungssicherheit für Kraftwerksbetreiber betrifft.",
+     "pro": "Sichtbarkeit bei Investoren und Finanzpresse.",
+     "con": ""
+    },
+    {
+     "date": "2026-12-15",
+     "title": "1Komma5° reicht Klage gegen deutsche Kraftwerksbeihilfe ein",
+     "source": "pv magazine",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUpfU2Y1VkFISVV4SjNZTTJNdmdiSkxfcG05dWJsa2g5NXZTS05OTWxydmNUWnJvNmJPOWZQQnZ0UkZwaldqZHRxUy05STh2Ylc5NmpBZ3hwUmZrM3lsc0ItR01HazFvMjhVNFFlRGVjWU9DZ1E2V1Bjd1ozd19fbl9wM3dzUFp4amt6T002VWFGaXJMV0w0RTNUWjlkUQ?oc=5",
+     "type": "Fachpresse · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "pv magazine berichtet über die Klage beim Gericht der EU gegen die Genehmigung der deutschen Kraftwerksbeihilfe durch die EU-Kommission.",
+     "pro": "Die Solarbranche nimmt 1KOMMA5° als Sprachrohr für dezentrale Lösungen wahr.",
+     "con": ""
+    },
+    {
+     "date": "2026-12-15",
+     "title": "Beihilfen: Flexibilitätsdienstleister klagt gegen Kraftwerksgesetz",
+     "source": "Table.Briefings",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYURnSWNFZVFiNHhTeDI4V0FZWlZMWldKd0FMUU9OZVZMbWpqdmVxMnhpN2E1SUFlNjgzRWp5Vkx2X0oxU1ZRRnVKb3N0eDBUd2dOUzY5R2xDdGtxOGFjZUVyQ0VwcTBpM0NBTjVJcFBIcVpDRkc2a0ZZYldlQXYwalloajRMV1BJR1g5NVphUlN5OFVDRkxnblhyWUIzUEk?oc=5",
+     "type": "Politik-Briefing (Paywall) · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "Table.Briefings ordnet 1KOMMA5° als \"Flexibilitätsdienstleister\" ein, der gegen das Kraftwerksgesetz klagt. Das Briefing richtet sich an Entscheider in Berlin und Brüssel.",
+     "pro": "Wird als Flexibilitätsanbieter und nicht nur als Solarinstallateur beschrieben.",
+     "con": ""
+    },
+    {
+     "date": "2026-12-16",
+     "title": "RWE Aktie: 1KOMMA5° wehrt sich gegen EU-Genehmigung",
+     "source": "Börse Global",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeU5NOGQwVmRrYUZ4S0tNOVZaOGNvRElqbDZEeGRVV1IzaEc1M0tWa2ZGUHZQUXNUOGJJQ2EyQm95ODFxOXZkUGRocXVVaWpOMHh4MWpFM1BPcU5CY1Ryd0lKclU4SHlMTUdtMnJOempLeHpWMXRnNDVQcm8tUGFRZ1g0WkJRVzdWQzhaeG5B?oc=5",
+     "type": "Börsenportal · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "Ein Börsenportal bewertet die Klage aus Sicht der RWE-Aktie, da Kraftwerksbetreiber von den Beihilfen profitieren würden.",
+     "pro": "",
+     "con": "Die Klage wird als Risiko für etablierte Versorger und deren Aktien gelesen; 1KOMMA5° erscheint als Störfaktor."
+    },
+    {
+     "date": "2026-12-03",
+     "title": "1KOMMA5°: Rekordniveau - Börsenstrompreis kratzt an der Ein-Euro-Marke",
+     "source": "VISION mobility",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGFFS0QtdnE1YUJiTVVTWkN6MzZlYUM3Nk01UWp0b2JPa1RZRElvdURva3B5c1VoUmZOZGk1MmdabFhiR1VuTWcteXFueUc3ZnVqX1AxQjAxSzRBdGpxblhUWEhvLTZUX2VhZTlFNWR0Nzd1MFp6S29GQnlERmk0cUZYTEllU3J1ME9CZWg3ZkRjdXptNVQxcXpaTEJlYnFRTVNPcFo1aUFjZDByM0dMc1Zwdl8?oc=5",
+     "type": "Fachpresse (Unternehmensmeldung) · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "1KOMMA5° kommentiert die Rekord-Börsenstrompreise von fast 1 €/kWh in der Dunkelflaute und wirbt dafür, Verbrauch mit Speicher und Energiemanager in günstige Stunden zu verschieben.",
+     "pro": "1KOMMA5° wird als Erklärer der Preisspitzen zitiert.",
+     "con": ""
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Fast 1 € / kWh: Dieser Nachmittag wird für etliche Haushalte zum Albtraum",
+     "source": "Giga",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEZtZFhaa0FSX1NTYmhpQnhLc1NKUThQVFlBSkg3dmc3eGpJeWRva1p5QVg1c1pXUjhZVGI0VjYweGZqbndFTF9qQllkMlRncEJNaDFrM2pSaDBDNDBSUlpjOF9MVlNtYU92LTh6XzZFdW05d0RqSTFxMWNBT2luc1g1VGt3R192MTBieUlnM2t5THRLWFdNRVBDMTZXOEpsTDNBdE9nM3RLX0ZDdXVzVVFkem80VzBfeWFZOXpJSQ?oc=5",
+     "type": "Verbrauchernachrichten · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "Giga berichtet über die Strompreisspitze am Nachmittag des 3. Dezember, die Haushalte mit dynamischen Tarifen direkt traf; 1KOMMA5° wird im Zusammenhang mit dynamischen Tarifen erwähnt.",
+     "pro": "",
+     "con": "Dynamische Tarife erscheinen als Risiko für Haushalte (\"Albtraum\")."
+    }
+   ],
+   "reviews": {
+    "sources": [
+     {
+      "name": "Trustpilot",
+      "url": "https://de.trustpilot.com/review/1komma5.com",
+      "score": 4.3,
+      "count": 5168,
+      "note": "Profil 1komma5.com"
+     }
+    ],
+    "history": [
+     {
+      "date": "2026-12-17",
+      "Trustpilot": 4.3
+     }
+    ],
+    "historyNote": "Erste Messung am 17. Dezember 2026. Der wöchentliche Lauf ergänzt den Verlauf; ein Vergleich mit vor sechs Monaten ist erst nach und nach möglich. Check24 und Verivox führen 1KOMMA5° nicht als Stromanbieter."
+   }
+  },
+  "enpal": {
+   "name": "Enpal",
+   "short": "Enpal",
+   "profile": "Solar, Speicher, Wärmepumpe und Wallbox zur Miete oder zum Kauf, Energiemanagement Enpal.One+ und virtuelles Kraftwerk über Flexa",
+   "window": "18. November – 17. Dezember 2026",
+   "headline": "Enpal: Wachstum bei Wärmepumpen, aber Fragen zu Service-Standort und Werbeversprechen.",
+   "lede": "Enpal meldet 30.000 installierte Wärmepumpen und taucht in Wärmepumpen-Vergleichen auf. Gleichzeitig berichtet pv magazine über den Ausbau eines Servicezentrums in Kairo, und eine Regionalzeitung prüft Lockpreise für Wärmepumpen. Bei Trustpilot steht Enpal bei 4,2, mit 16 % Ein-Stern-Bewertungen.",
+   "news": [
+    {
+     "date": "2026-12-17",
+     "title": "Wärmepumpe Test 2026: Hersteller, Anbieter, Erfahrungen & Modelle im Vergleich",
+     "source": "n-tv",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iZXlfbXRVdmNvS0FzNWVOTVVwMDlnVk1FbDF3dFNUYlUxX1Y3R25PUTRWNU8wQV8tQ0xZaEhHU3RRUnhTTDRTUEJjVjl3SFBUQXBRd09PLUNINTBlaG1rMHlUQQ?oc=5",
+     "type": "Vergleichsportal / Ratgeber · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "n-tv vergleicht Hersteller und Anbieter von Wärmepumpen; Enpal ist einer der aufgeführten Komplettanbieter.",
+     "pro": "Präsenz in einem reichweitenstarken Anbietervergleich.",
+     "con": ""
+    },
+    {
+     "date": "2026-12-16",
+     "title": "Enpal baut Kompetenzzentrum für deutschsprachige Mitarbeiter in Kairo aus",
+     "source": "pv magazine",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSjNIdzN3NFVPbDFHUU00TER2VUluR1VmeS1pSlM5U1RKTF9qeXJaVTVVQzFFWWtkQ2FLTmJnYVhXcGNHZThwaEREQm0xdzdobjVBdnFQbHNmbm1UTXI3SFVDRHh2Vk9wRUNfV3pQbU1BNlg1QTZGMG1LR0dpYUtfY001SHNnQXZHTTgzSE1YOXduRDRyZnp5YkJSUG9iNWp2QlhsRkEwaTUwbFBPTDZUckk5aw?oc=5",
+     "type": "Fachpresse · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "Enpal baut in Kairo ein Kompetenzzentrum mit deutschsprachigen Mitarbeitenden aus, vermutlich für Planung und Kundenservice.",
+     "pro": "Mehr Kapazität für Service und Planung bei weiter hohem Wachstum.",
+     "con": "Kann als Verlagerung von Service ins Ausland gelesen werden; Kundenservice ist laut Trustpilot ohnehin ein Schwachpunkt."
+    },
+    {
+     "date": "2026-12-15",
+     "title": "Direktvermarktung: Kritik am Bonus für kleine PV-Anlagen",
+     "source": "ZFK",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ0VzZkpSekVmX0JaYXozNE9OM3RrVjZJWndvWE1paWJ5SjhlaTBrVVNxX05XNy1kcXhGVkxjRENmbmsxU3F6Y3BYUGRBMERnamEyOV8yQmVtVmJQUmtERVBhblNld0FQdmFYQm82cVBnSDlqR1JmRE02QWpXYXpkTHB3?oc=5",
+     "type": "Fachpresse · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "Die ZFK berichtet über Kritik an einem geplanten Bonus für die Direktvermarktung kleiner PV-Anlagen. Enpal, das mit Flexa Speicher bündelt und vermarktet, wird in der Debatte erwähnt.",
+     "pro": "Enpal ist Teil der Debatte um die Vermarktung kleiner Anlagen.",
+     "con": "Die Förderung, von der Aggregatoren wie Enpal profitieren könnten, steht in der Kritik."
+    },
+    {
+     "date": "2026-11-20",
+     "title": "Wärmepumpe für 7.999 Euro in Mannheim? Was hinter der Werbung steckt",
+     "source": "Mannheimer Morgen",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaFdHOTFyT19wR2dZSFk5SDJWZ2tOM1l5TWljVWNOSXJHX2JqOFN6b19rZFo0bW1sR2x0MGlFa2FKdnNqa2I4NFNmb1E0NXZpbEYxc0dVNU82U0tJSC1oSFQ2M3JZOENIOW13TkFjT0NocFpselNNWWRXYnFNUVdiSnN2eDBEaXJHWE9xRHB2bnZhNEF0bXZCdER5MUUtRGNodE9oTDljdXJpVmxoLTlFUDZHeWE5VDNwd21fbGxhZDFQZ0I5c0VFUDZ0S2pjRFJGR1IwdWtmM25SSG1IRVdieW54aXczVlk?oc=5",
+     "type": "Regionalnachrichten · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "Die Zeitung prüft Werbung für Wärmepumpen zum Festpreis von 7.999 € und erklärt, welche Kosten und Förderbedingungen dahinterstehen; Enpal wird im Artikel genannt.",
+     "pro": "",
+     "con": "Lockpreis-Werbung wird kritisch hinterfragt."
+    },
+    {
+     "date": "2026-11-18",
+     "title": "Enpal erreicht neuen Wachstumsrekord: 30.000 Wärmepumpen installiert",
+     "source": "Enpal Corporate",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNckFXU1J6ZHFMU3drVmJ0TkVtWXJJMzdlNVFyOW1Zb3A5YVEycnRKUTJCNTRlSGFqSVRsajdid0JfdFBQTVh2ZUZYX3ljRTF3Y3dhVm81cllDVmZsSEwxTlRwZFVjZWdSeU1ia3FtMnVPYU1NRmFEYjBwa2l1QVFfdzlCWWFVeldzOHI1N0JCZk5DdEFiN3luT3U1NnVvU0lXcmxmRUlzWUpQNDYyZmk4U0kyM0dodXVqM1E?oc=5",
+     "type": "Pressemitteilung",
+     "summary": "Enpal meldet 30.000 installierte Wärmepumpen und spricht von einem Wachstumsrekord.",
+     "pro": "Belegt Größe und Wachstum im Wärmepumpenmarkt.",
+     "con": ""
+    }
+   ],
+   "reviews": {
+    "sources": [
+     {
+      "name": "Trustpilot",
+      "url": "https://de.trustpilot.com/review/enpal.de",
+      "score": 4.2,
+      "count": 32345,
+      "note": "16 % Ein-Stern-Bewertungen"
+     }
+    ],
+    "history": [
+     {
+      "date": "2026-12-17",
+      "Trustpilot": 4.2
+     }
+    ],
+    "historyNote": "Erste Messung am 17. Dezember 2026. Der wöchentliche Lauf ergänzt den Verlauf. Laut Trustpilot loben Kund*innen Montage und Bauleitung, kritisieren aber Erreichbarkeit und Dauer."
+   }
+  },
+  "tibber": {
+   "name": "Tibber",
+   "short": "Tibber",
+   "profile": "Ökostromanbieter mit dynamischem Stundentarif, App, Pulse-Zähleradapter und Smart-Home-Steuerung",
+   "window": "18. November – 17. Dezember 2026",
+   "headline": "Tibber: neuer Deutschlandchef, und die Dunkelflaute stellt den dynamischen Tarif auf die Probe.",
+   "lede": "Tibber holt einen Manager von Lichtblick als Deutschlandchef. Die Rekordpreise im Dezember machen den dynamischen Tarif zum Medienthema: Ratgeber erklären, wer Spitzen zahlt, ein Kundenbericht verteidigt den Tarif. Auf Trustpilot liegt Tibber bei 3,6, mit Kritik am Kundenservice.",
+   "news": [
+    {
+     "date": "2026-12-10",
+     "title": "Deutschland im Dunkelflauten-Modus – so sieht die neue Strompreis-Realität aus",
+     "source": "WELT",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSzVFbU9XZG9TdVhvdUlwelE1b2RZb3pPdjNReWthc2o2WVVjM2IwVHFzSy1scnNwbENGNm9XYU5UZW43UTNyT1loUW95LWdPUXU2Z19NSmdoYno0U0pBbXg2cDFvc3FiY2hNZG5mVlNUMUFFSTdTbHRQbHZFWEZ4QjJoM0VERG9lbklRQTV5NWI1Rnc1eFZSbzZRQXdZc2dTY3dtZXdmcVd2Ykd5aGF0b1VzbXNWd3loRmFOeGtJRG5LcDFFM05yWi1JZEdIZHpYaUt2NC1zMEs4QQ?oc=5",
+     "type": "Leitmedium · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "WELT beschreibt die stark schwankenden Strompreise in der Dunkelflaute und was sie für Kund*innen mit dynamischen Tarifen wie Tibber bedeuten.",
+     "pro": "Tibber steht exemplarisch für dynamische Tarife.",
+     "con": "Kund*innen mit dynamischem Tarif zahlten die Preisspitzen direkt."
+    },
+    {
+     "date": "2026-12-04",
+     "title": "Strompreis-Rekord an der Börse: Warum ich trotzdem Tibber-Kunde bleibe",
+     "source": "inside digital",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDVyRXhUTXV0OFF6ejhZRUJjT2lJMjZ6TXVZbGZPQ0c3dE9FWmJQZTVwNEdVdFlGWV81WmxiNm5ucGJxYjNodkRjeDFQWmdQSEtvNElEdEljQmJEMlA0WlBQNEhDamxCNUQweFlYNGhPNzdROHg5UmRkVXhRcUZqdjFud0FQa2tRZl91V2xYMjFhQnNzU29udU1rNlVmWWItR2gwOUtiNTDSAa4BQVVfeXFMTUxpa3dkSVVSanpZd0ZCdDdZMVpPcGxNRFUwaVJKSHptUm50ZVR2RTNhUmF4Y21YbEcycFJCbDV3M1puRUhZa1FRWkZYSVp6dlhKdmhtUXZOb29ETnE2NUZ2TXNSU3NVSkQwSGNlVDFiaDhYSzFVQ1h3QndLbG5uTzdQREw2U2ZseThRWnJHN2VaR2dJOUpZMEU3eE1WOGl6XzUyRHBnaVE1ZjN6ZERn?oc=5",
+     "type": "Technik-/Verbrauchermagazin · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "Ein Autor erklärt, warum er trotz der Rekordpreise bei Tibber bleibt: Über das Jahr gerechnet und mit gesteuertem Verbrauch lohne sich der Tarif weiterhin.",
+     "pro": "Persönliche Empfehlung trotz Preisspitzen.",
+     "con": "Der Artikel bestätigt, dass Kund*innen an Spitzentagen deutlich mehr zahlten."
+    },
+    {
+     "date": "2026-12-04",
+     "title": "Tibber-Umfrage: Die meisten laden meist zu Hause",
+     "source": "VISION mobility",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUld1VnFFMTlLMUVBUmJCNzVvRW9IYWpCS2xITUxWbm9hQ2piRFA0bFFka0ZHQXNuNkZVNDM3dWRCRDVOWEdvTWVtX1cyWFNCcThQVUwxdThMZWg1M3JlMnRaYmdzR1JfaTRud1o1dkdjRGRUNGh0UFlZQlM1cHJnZGMtbmxDNjNtT0dXajZHdmFPTnZrd1Y3TzFaOU5FaGxmOTJVcTlsaGhGTTlkS0QzM0Y0VWFOZw?oc=5",
+     "type": "Fachpresse (Unternehmensumfrage) · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "Eine Tibber-Umfrage unter E-Auto-Fahrenden zeigt, dass die meisten überwiegend zu Hause laden.",
+     "pro": "Datenbasierte PR stützt das Geschäftsmodell smartes Laden zu Hause.",
+     "con": ""
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Strompreise explodieren auf 140 Cent – am Donnerstag: Stromkunden zahlen Rekordpreise",
+     "source": "agrarheute",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWNfamJCUjRWUkFUdEpHNGNyRXBMTmhYRXhTOVVUaUxuN1NuYXo5TVFiS1VkdWNiYWZsbURIcElUOW9MVnJTUDRIaWpzSDBLZkMxc2lHNjBfQmVsT0NCNHJHd043SlhtWDJlcVJEeXRuaFRXdm5UQmhEUjVpZ2JJaGNzOWNMaURQeGEwdlZDNWdDNWNRaTJubTNwaGpfYjZ2U056czJza2NPLXJEeUdFZHNBRWFjdmI3R2FNMGZrYlQ?oc=5",
+     "type": "Fachpresse Landwirtschaft · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "agrarheute berichtet über Endkundenpreise von bis zu 140 Cent/kWh am 3. Dezember bei dynamischen Tarifen; Tibber wird als Anbieter genannt.",
+     "pro": "",
+     "con": "Tibber wird mit Rekordpreisen für Endkund*innen in Verbindung gebracht."
+    },
+    {
+     "date": "2026-11-24",
+     "title": "Tibber: Neuer Deutschlandchef, neuer Kurs",
+     "source": "ZFK",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2EyZndIZHdnOEF6Q25nZ1NZSHd3eVVXNDF3VlozNklTNEFZY1BHS2MyTGVsaHlRZU1nT2E0b3hhUVM0LWx4WHdsSW93enlleGdnQVpZMlNJd3FtejNEc3ZSQ3dVNElqdWlyalZtaVpyWWxxR1JmTDB6bGc0bjQ3SHFHWkpFaEF5a1B6cVBMODg1R1BRZThoTWwyS3MyOF9IWG1hMk1Qaw?oc=5",
+     "type": "Fachpresse · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "Die ZFK berichtet über den neuen Deutschlandchef von Tibber und eine strategische Neuausrichtung im deutschen Markt.",
+     "pro": "Neuer Kurs signalisiert Ambition im deutschen Markt.",
+     "con": ""
+    },
+    {
+     "date": "2026-11-24",
+     "title": "Tibber wirbt Gerlof bei Lichtblick ab",
+     "source": "energate messenger",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeGMtNW8wWUdZdVFrckg4VnlaNnJUaWZzZ204ZURRWU1lRE1zei11emRiaVF2ZUpxbnhvazRsZm9laHJMei03NWVxdTdScTlGRTNobEYtaENvcThNb2lNYUEzaWkwS2praEFCR25zdU9QYUI3WWx3czYxMDlXSmU5RkNTUTdKZUliNGh3?oc=5",
+     "type": "Fachpresse (Personalie) · Zusammenfassung aus Überschrift und Teaser",
+     "summary": "Tibber holt einen Manager von Lichtblick (Gerlof) für die Führung in Deutschland.",
+     "pro": "Erfahrene Führungskraft aus dem etablierten Ökostrommarkt.",
+     "con": ""
+    }
+   ],
+   "reviews": {
+    "sources": [
+     {
+      "name": "Trustpilot",
+      "url": "https://de.trustpilot.com/review/tibber.com",
+      "score": 3.6,
+      "count": 5310,
+      "note": "Profil tibber.com, alle Länder"
+     }
+    ],
+    "history": [
+     {
+      "date": "2026-12-17",
+      "Trustpilot": 3.6
+     }
+    ],
+    "historyNote": "Erste Messung am 17. Dezember 2026. Der wöchentliche Lauf ergänzt den Verlauf. Das Trustpilot-Profil tibber.com bündelt Bewertungen aus allen Tibber-Ländern; Kritik betrifft vor allem den Kundenservice und Preisspitzen."
+   }
+  }
  }
 }
