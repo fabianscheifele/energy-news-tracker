@@ -2,8 +2,12 @@
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nachrichten und Feedback-Dashboard</title>
 <meta name="claude:search" content="Wöchentliches Nachrichten und Feedback-Dashboard für neue Energieanbieter in Deutschland mit Auswahlknöpfen je Unternehmen: die fünf wichtigsten Energiemarkt-Themen der Woche mit weiteren Quellen und Kommunikationsansätzen, alle Artikel über das Unternehmen mit Zusammenfassung und Plus-/Minus-Spalten, Social-Media-Themen als Treemap und Kundenbewertungen mit Verlauf. Auch Pressespiegel, Medienmonitor oder News- und Stimmungs-Tracker genannt.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <style>
+@font-face{font-family:Manrope;font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:Manrope;font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0a24);--ink:light-dark(#140a2e,#f2eefc);--mute:light-dark(#5b5470,#a9a2c2);--line:light-dark(#e6e2f0,#2a2347);--band:#180048;--bandsub:#cfc4ff;--bandtxt:#e4dcff;--onacc:#180048;--acct:#f050f8;--bandink:#ffffff;--acc:#f050f8;--pos:light-dark(#0a7a3a,#4fd486);--neg:light-dark(#c0283a,#ff7a88);--card:light-dark(#f7f5fc,#18123a);--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -121,7 +125,15 @@ const PAL={Trustpilot:'var(--s1)',Check24:'var(--s2)',Verivox:'var(--s3)'};
   '1komma5':{band:'#141414',bandsub:'#9be8d6',bandtxt:'#e6e6e6',acc:'#2ed3b0',acct:'light-dark(#6a1fb0,#b27cf0)',onacc:'#141414',s1:'light-dark(#6a1fb0,#b27cf0)'},
   enpal:{band:'#0a1f44',bandsub:'#ffe27a',bandtxt:'#dfe6f3',acc:'#ffd400',acct:'light-dark(#8a6d00,#ffd400)',onacc:'#0a1f44',s1:'light-dark(#0a1f44,#ffd400)'},
   tibber:{band:'#0b1f3a',bandsub:'#9fdcf5',bandtxt:'#dbe8f5',acc:'#23b0e6',acct:'light-dark(#0a7fb0,#23b0e6)',onacc:'#0b1f3a',s1:'light-dark(#0a7fb0,#23b0e6)'}};
-(window.DASHBOARD_DATA?Promise.resolve(window.DASHBOARD_DATA):fetch('data.json').then(r=>r.json())).then(D=>{
+// Daten vor der Anzeige bereinigen: Zahlen erzwingen, nur http(s)-Links, sichere Unternehmens-IDs
+const NUM=new Set(['rank','coverage','posts','engagement','pos','neg','count','sentiment','group','search','tid']);
+const URLK=new Set(['url','l']);
+const safeUrl=u=>{try{const x=new URL(String(u));return /^https?:$/.test(x.protocol)?x.href:'#'}catch(e){return '#'}};
+const clean=v=>{if(Array.isArray(v))return v.map(clean);if(v&&typeof v==='object'){const o={};for(const [k,x] of Object.entries(v)){o[k]=NUM.has(k)&&x!=null&&typeof x!=='object'?(Number(x)||0):URLK.has(k)&&typeof x==='string'?safeUrl(x):clean(x)}return o}return v};
+const cleanHist=h=>(Array.isArray(h)?h:[]).map(r=>{const o={date:String(r.date||'').slice(0,10)};for(const [k,x] of Object.entries(r))if(k!=='date'&&x!=null)o[k]=Number(x);return o});
+(window.DASHBOARD_DATA?Promise.resolve(window.DASHBOARD_DATA):fetch('data.json').then(r=>r.json())).then(raw=>{
+ const D=clean(raw);D.reviews.history=cleanHist(raw.reviews&&raw.reviews.history);D.reviews.sources.forEach(s=>s.score=s.score==null?null:Number(s.score));
+ for(const [k,c] of Object.entries(D.companies||{})){if(!/^[a-z0-9-]{1,30}$/.test(k)){delete D.companies[k];continue}if(c.reviews){c.reviews.history=cleanHist(c.reviews.history);c.reviews.sources.forEach(s=>s.score=s.score==null?null:Number(s.score))}}
  // Unternehmen: Octopus nutzt die bisherigen Felder, weitere kommen aus D.companies
  const O=D.octopus,opos=O.filter(a=>a.pro).length,oneg=O.filter(a=>a.con).length;
  const CO={octopus:{...(D.octopusMeta||{name:'Octopus Energy Deutschland',short:'Octopus'}),news:O,reviews:D.reviews,social:D.social,window:D.octopusWindow,
@@ -156,7 +168,7 @@ const PAL={Trustpilot:'var(--s1)',Check24:'var(--s2)',Verivox:'var(--s3)'};
    ends.push([n,pts[pts.length-1][1]])});
   ends.sort((a,b)=>a[1]-b[1]);for(let i=1;i<ends.length;i++)if(ends[i][1]-ends[i-1][1]<15)ends[i][1]=ends[i-1][1]+15;
   const lx=H.length>1?W-R+10:x(H[0].date)+12;
-  ends.forEach(e=>s+=`<text x="${lx}" y="${e[1]+4}" font-size="13" fill="var(--ink)">${e[0]}</text>`);
+  ends.forEach(e=>s+=`<text x="${lx}" y="${e[1]+4}" font-size="13" fill="var(--ink)">${E(e[0])}</text>`);
   s+=`<rect id="hit" x="${L}" y="${T}" width="${W-L-R}" height="${Ht-T-B}" fill="transparent"/><line id="xh" y1="${T}" y2="${Ht-B}" stroke="var(--mute)" stroke-dasharray="3 3" visibility="hidden"/>`;
   svg.innerHTML=s;
   const hit=svg.querySelector('#hit'),xh=svg.querySelector('#xh');
@@ -202,9 +214,9 @@ const PAL={Trustpilot:'var(--s1)',Check24:'var(--s2)',Verivox:'var(--s3)'};
    const d=s.score!=null&&old!=null?(s.score-old):null;
    const ch=d==null?(s.score!=null?'Noch kein 6-Monats-Vergleich':''):(d>0?'+':d<0?'−':'±')+Math.abs(d).toFixed(3).replace(/0+$/,'').replace(/\.$/,'').replace('.',',')+' ggü. '+fmt(od);
    return `<div class="tile"><div class="meta">${cols[s.name]?`<span class="sw" style="background:${cols[s.name]}"></span>`:''}<a href="${E(s.url)}" target="_blank" rel="noopener">${E(s.name)}</a></div><b>${s.score!=null?s.score.toFixed(1).replace('.',',')+' ★':'—'}</b><div class="d">${s.count?s.count.toLocaleString('de-DE')+' Bewertungen':''}${s.note?(s.count?' · ':'')+E(s.note):''}</div><div class="d">${E(ch)}</div></div>`}).join('');
-  $('lg').innerHTML=names.map(n=>`<span><i style="background:${cols[n]}"></i>${n}</span>`).join('');
+  $('lg').innerHTML=names.map(n=>`<span><i style="background:${cols[n]}"></i>${E(n)}</span>`).join('');
   $('hnote').textContent=(C.reviews.historyNote||'').replace(' Download the data: exports/customer_feedback_scores.xlsx.','');
-  $('ht').innerHTML='<tr><th>Datum</th>'+names.map(n=>`<th>${n}</th>`).join('')+'</tr>'+H.map(r=>`<tr><td>${fmt(r.date)}</td>${names.map(n=>`<td>${r[n]??'—'}</td>`).join('')}</tr>`).join('');
+  $('ht').innerHTML='<tr><th>Datum</th>'+names.map(n=>`<th>${E(n)}</th>`).join('')+'</tr>'+H.map(r=>`<tr><td>${fmt(r.date)}</td>${names.map(n=>`<td>${r[n]??'—'}</td>`).join('')}</tr>`).join('');
   draw();
   // Social
   const S=C.social;$('sh').textContent='Worüber auf Social Media über '+C.short+' gesprochen wird';
@@ -217,7 +229,7 @@ const PAL={Trustpilot:'var(--s1)',Check24:'var(--s2)',Verivox:'var(--s3)'};
    $('tmli').dataset.empty=li?'':'Noch keine LinkedIn-Auswertung für '+C.short+'.';$('tmfb').dataset.empty=fb?'':'Noch keine Facebook-Auswertung für '+C.short+'.';
    $('lim').textContent=li?li.posts+' Beiträge, '+(li.window||'letzte 3 Monate'):'';$('fbm').textContent=fb?(fb.group!=null?fb.posts+' Beiträge ('+fb.group+' aus der Community-Gruppe, '+fb.search+' über die Facebook-Suche)':fb.posts+' Beiträge, '+(fb.window||'')):'';
    $('meth').innerHTML=S.method.map(m=>`<dt>${E(m[0])}</dt><dd>${E(m[1])}</dd>`).join('');
-   $('stab').innerHTML='<tr><th>Plattform</th><th>Thema</th><th>Beiträge</th><th>Engagement</th><th>Stimmung</th><th>+ Beiträge</th><th>− Beiträge</th></tr>'+[...(li?li.topics:[]).map(t=>({...t,p:'LinkedIn'})),...(fb?fb.topics:[]).map(t=>({...t,p:'Facebook'}))].map(t=>`<tr><td>${t.p}</td><td>${E(t.topic)}</td><td>${t.posts}</td><td>${t.engagement}</td><td>${t.sentiment>0?'+':''}${t.sentiment.toFixed(2)}</td><td>${t.pos}</td><td>${t.neg}</td></tr>`).join('');
+   $('stab').innerHTML='<tr><th>Plattform</th><th>Thema</th><th>Beiträge</th><th>Engagement</th><th>Stimmung</th><th>+ Beiträge</th><th>− Beiträge</th></tr>'+[...(li?li.topics:[]).map(t=>({...t,p:'LinkedIn'})),...(fb?fb.topics:[]).map(t=>({...t,p:'Facebook'}))].map(t=>`<tr><td>${E(t.p)}</td><td>${E(t.topic)}</td><td>${t.posts}</td><td>${t.engagement}</td><td>${t.sentiment>0?'+':''}${t.sentiment.toFixed(2)}</td><td>${t.pos}</td><td>${t.neg}</td></tr>`).join('');
   }
   tmDraw.tmli();tmDraw.tmfb();
   $('foot').innerHTML='Quellen: Google News RSS (deutsche Ausgabe), Verlagsseiten, Trustpilot'+(cur==='octopus'?', Check24, Verivox, Google Maps, LinkedIn-Suche und Facebook (Community-Gruppe und Beitragssuche)':'')+'. Artikel hinter einer Paywall sind anhand des öffentlichen Teasers zusammengefasst. Zusammenfassungen, Stimmungen und Kommunikationsvorschläge hat Claude erstellt; bitte stichprobenartig prüfen. Die Kommunikationsvorschläge beruhen auf öffentlichen Aussagen von '+E(C.name)+' und sind keine offiziellen Positionen des Unternehmens. Links über news.google.com leiten zur jeweiligen Quelle weiter.';

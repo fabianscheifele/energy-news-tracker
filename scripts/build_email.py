@@ -11,6 +11,12 @@ src = Path(sys.argv[1]) if len(sys.argv) > 1 else root / "data.json"
 out = Path(sys.argv[2]) if len(sys.argv) > 2 else root / "email.html"
 D = json.loads(src.read_text(encoding="utf-8"))
 E = lambda s: html.escape(str(s or ""))
+
+
+def U(u):
+    """Escaped link, only http(s); anything else becomes '#'."""
+    u = str(u or "").strip()
+    return E(u) if u.lower().startswith(("http://", "https://")) else "#"
 F = "font-family:Arial,Helvetica,sans-serif;"
 INK, MUTED, LINE, BRAND = "#1a1a2e", "#5c5c70", "#e3e3ea", "#180048"
 SHORT = {"n-tv.de": "n-tv", "NDR.de": "NDR", "DIE ZEIT": "ZEIT", "pv magazine Deutschland": "pv magazine", "bundesregierung.de": "Bundesregierung"}
@@ -45,7 +51,7 @@ parts.append(f'<tr><td style="background:{BRAND};padding:22px 24px;{F}color:#fff
 # 1. Markt
 parts.append(h2("Top 5 Themen im deutschen Energiemarkt", "Gerankt nach der Zahl deutscher Medien, die berichtet haben."))
 for m in D["market"]:
-    alt = " · ".join(f'<a href="{E(a["l"])}" style="color:{BRAND}">{E(SHORT.get(a["s"], a["s"]))}</a>' for a in m.get("alt", [])[:5])
+    alt = " · ".join(f'<a href="{U(a["l"])}" style="color:{BRAND}">{E(SHORT.get(a["s"], a["s"]))}</a>' for a in m.get("alt", [])[:5])
     c = m.get("comms") or {}
     comms = ""
     if c:
@@ -53,7 +59,7 @@ for m in D["market"]:
                  f'<b>So kann Octopus das Thema nutzen</b> <span style="color:{MUTED}">(Vorschlag von Claude)</span><br>'
                  f'<b>Haltung:</b> {E(c.get("stance"))}<br><b>Angebote:</b> {E(c.get("services"))}<br><b>Mögliche Botschaft:</b> {E(c.get("message"))}</td></tr></table>')
     parts.append(f'<tr><td style="padding:10px 0;border-bottom:1px solid {LINE};{F}">'
-                 f'<div style="font-size:15px;font-weight:bold;color:{INK}">{m["rank"]}. <a href="{E(m["url"])}" style="color:{INK};text-decoration:none">{E(m["title"])}</a></div>'
+                 f'<div style="font-size:15px;font-weight:bold;color:{INK}">{m["rank"]}. <a href="{U(m["url"])}" style="color:{INK};text-decoration:none">{E(m["title"])}</a></div>'
                  f'<div style="font-size:12px;color:{MUTED};padding:2px 0 4px">{E(m["source"])} · {de_date(m["date"])} · {m.get("coverage","")} Medien berichten</div>'
                  f'<div style="font-size:13px;color:{INK};line-height:1.45">{E(m.get("why"))}</div>'
                  + (f'<div style="font-size:12px;color:{MUTED};padding-top:5px">Weitere Quellen: {alt}</div>' if alt else "")
@@ -62,7 +68,7 @@ for m in D["market"]:
 # 2. Octopus in den Medien
 rows = "".join(
     f'<tr><td style="padding:8px 6px;border-bottom:1px solid {LINE};{F}font-size:13px;color:{INK};vertical-align:top;line-height:1.4">'
-    f'<a href="{E(o["url"])}" style="color:{INK};font-weight:bold;text-decoration:none">{E(o["title"])}</a><br>'
+    f'<a href="{U(o["url"])}" style="color:{INK};font-weight:bold;text-decoration:none">{E(o["title"])}</a><br>'
     f'<span style="font-size:11px;color:{MUTED}">{E(o["source"])} · {de_date(o["date"])} · {E(o.get("type"))}</span><br>{E(o.get("summary"))}</td>'
     f'<td style="padding:8px 6px;border-bottom:1px solid {LINE};{F}font-size:12px;color:#1e7a46;vertical-align:top;width:22%">{E(o.get("pro"))}</td>'
     f'<td style="padding:8px 6px;border-bottom:1px solid {LINE};{F}font-size:12px;color:#b3261e;vertical-align:top;width:22%">{E(o.get("con"))}</td></tr>'
@@ -136,7 +142,7 @@ for cid, C in (D.get("companies") or {}).items():
     parts.append(f'<tr><td style="padding:8px 0;{F}font-size:13px;color:{INK};line-height:1.45">{E(C.get("lede"))}</td></tr>')
     rows = "".join(
         f'<tr><td style="padding:6px;border-bottom:1px solid {LINE};{F}font-size:12px;color:{INK};vertical-align:top;line-height:1.4">'
-        f'<a href="{E(o["url"])}" style="color:{INK};font-weight:bold;text-decoration:none">{E(o["title"])}</a><br><span style="font-size:11px;color:{MUTED}">{E(o["source"])} · {de_date(o["date"])}</span></td>'
+        f'<a href="{U(o["url"])}" style="color:{INK};font-weight:bold;text-decoration:none">{E(o["title"])}</a><br><span style="font-size:11px;color:{MUTED}">{E(o["source"])} · {de_date(o["date"])}</span></td>'
         f'<td style="padding:6px;border-bottom:1px solid {LINE};{F}font-size:11px;color:#1e7a46;vertical-align:top;width:25%">{E(o.get("pro"))}</td>'
         f'<td style="padding:6px;border-bottom:1px solid {LINE};{F}font-size:11px;color:#b3261e;vertical-align:top;width:25%">{E(o.get("con"))}</td></tr>'
         for o in C.get("news", []))

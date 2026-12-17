@@ -20,3 +20,10 @@ Lokal ansehen: `index.html` einfach per Doppelklick öffnen. Die Daten kommen da
 Oben im Dashboard wählt man das Unternehmen: Octopus Energy Deutschland, 1KOMMA5°, Enpal oder Tibber. Mit dem Unternehmen wechseln die Kommunikationsvorschläge zu den Marktthemen, die Medienanalyse und das Kundenfeedback. Ein Link wie `index.html#enpal` öffnet direkt die Enpal-Ansicht.
 
 In `data.json` liegen die Octopus-Daten wie bisher unter `octopus`, `reviews` und `social`; weitere Unternehmen stehen unter `companies.<id>` (`news`, `reviews`, `headline`, `lede`), ihre Kommunikationsvorschläge unter `market[].commsBy.<id>`. Ein neues Unternehmen braucht nur einen Eintrag in `companies` und je Marktthema einen in `commsBy`. Social Media gibt es bisher nur für Octopus.
+
+## Sicherheit und Datenschutz
+
+- Keine externen Skripte, Schriften oder Tracker: Die Schrift Manrope liegt in `fonts/` (SIL Open Font License 1.1).
+- Content-Security-Policy und `no-referrer` im `<head>` von `index.html`.
+- Alle Daten aus `data.json` werden vor der Anzeige bereinigt (Links nur http/https, Zahlenfelder als Zahl, Texte HTML-escaped).
+- Social-Media-Autor:innen sind anonymisiert; es werden keine Zugangsdaten oder Schlüssel im Repository gespeichert.
