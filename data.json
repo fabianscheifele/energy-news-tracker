@@ -1600,6 +1600,123 @@
      }
     ],
     "historyNote": "Erste Messung am 18. Dezember 2026. Der wöchentliche Lauf ergänzt den Verlauf. Die Bewertungen betreffen vor allem Wallbox-Bestellungen und Service, nicht das Energiegeschäft mit Geschäftskunden."
+   },
+   "social": {
+    "li": {
+     "posts": 15,
+     "window": "4.–18. Dezember 2026",
+     "topics": [
+      {
+       "topic": "Lkw-Laden im Depot (Truck Charging, ChargePilot)",
+       "posts": 7,
+       "engagement": 408,
+       "sentiment": 1.0,
+       "pos": 7,
+       "neg": 0,
+       "example": "Co-Innovationsprojekt Truck Charging mit UnternehmerTUM abgeschlossen",
+       "tid": 1
+      },
+      {
+       "topic": "Vehicle-to-Grid mit VW/Elli und Mercedes",
+       "posts": 4,
+       "engagement": 245,
+       "sentiment": 0.75,
+       "pos": 3,
+       "neg": 0,
+       "example": "„Deutschlands größter Stromspeicher steht in der Garage“",
+       "tid": 2
+      },
+      {
+       "topic": "Partner, Messen und Energiemanagement",
+       "posts": 2,
+       "engagement": 172,
+       "sentiment": 1.0,
+       "pos": 2,
+       "neg": 0,
+       "example": "Solar Manager und The Mobility House gemeinsam auf der Messe",
+       "tid": 3
+      },
+      {
+       "topic": "Unternehmen, KI und Produkte",
+       "posts": 2,
+       "engagement": 141,
+       "sentiment": 0.5,
+       "pos": 1,
+       "neg": 0,
+       "example": "Beraterin begleitet KI-Transformation bei The Mobility House",
+       "tid": 4
+      }
+     ]
+    },
+    "fb": {
+     "posts": 13,
+     "window": "ohne Datum, teils älter",
+     "topics": [
+      {
+       "topic": "Wallboxen und Ladehardware",
+       "posts": 6,
+       "engagement": 54,
+       "sentiment": 0.93,
+       "pos": 4,
+       "neg": 0,
+       "example": "10 Jahre Partnerschaft mit ABL, Wallbox in ChargePilot integriert",
+       "tid": 1
+      },
+      {
+       "topic": "Vehicle-to-Grid mit Mercedes und VW",
+       "posts": 5,
+       "engagement": 17,
+       "sentiment": -0.32,
+       "pos": 3,
+       "neg": 1,
+       "example": "GLC-Forum: Bidi-Laden nur mit Wallbox und Tarif von The Mobility House",
+       "tid": 2
+      },
+      {
+       "topic": "Stromtarif und App-Anbindung",
+       "posts": 1,
+       "engagement": 0,
+       "sentiment": -1.0,
+       "pos": 0,
+       "neg": 1,
+       "example": "App des Tarifs hat keine Anbindung an die Fronius-Wallbox",
+       "tid": 3
+      },
+      {
+       "topic": "E-Mobilität und Energiewende allgemein",
+       "posts": 1,
+       "engagement": 369,
+       "sentiment": 0.0,
+       "pos": 0,
+       "neg": 0,
+       "example": "Cleanthinking: Elektroauto als Stromspeicher",
+       "tid": 4
+      }
+     ]
+    },
+    "intro": "15 deutschsprachige LinkedIn-Beiträge aus rund zwei Wochen und 13 Facebook-Beiträge über The Mobility House. Das Unternehmen ist vor allem im B2B-Geschäft aktiv; es gibt keine deutsche Kunden-Community auf Facebook, daher ist die Facebook-Basis klein.",
+    "method": [
+     [
+      "LinkedIn",
+      "Inhaltssuche nach „Mobility House“ kombiniert mit Energie- und Ladebegriffen (Laden, Strom, Speicher, bidirektional, Energie, V2G, ChargePilot, Mercedes, Elli), sortiert nach Datum, mit Fabians LinkedIn-Zugang im Browser der Claude-App, 4.–18. Dezember 2026. Die reine Namenssuche liefert sehr viele fremde Treffer (z. B. Mobility Housing). Nur deutschsprachige Beiträge, die das Unternehmen nennen; langsam gescrollt."
+     ],
+     [
+      "Facebook",
+      "Mit Fabians Facebook-Zugang: Beitragssuche nach „Mobility House Wallbox“. Die reine Namenssuche findet vor allem einen britischen Händler für Mobilitätshilfen. Es gibt keine öffentliche deutsche Nutzergruppe. Facebook zeigt hier kein Datum; einzelne Beiträge sind älter. Mitglieder sind anonymisiert."
+     ],
+     [
+      "Themen und Stimmung",
+      "Von Claude manuell zu Themen gruppiert. Stimmung je Beitrag gegenüber dem Unternehmen: +1 positiv, 0 neutral oder Frage, −1 negativ. Eigene Beiträge des Unternehmens und von Partnern zählen als positiv. LinkedIn: einfacher Durchschnitt; Facebook: nach Engagement + 1 gewichtet."
+     ],
+     [
+      "Engagement",
+      "Summe aus Reaktionen, Kommentaren und Reposts, wie beim Erfassen angezeigt; einzelne Werte können fehlen."
+     ],
+     [
+      "Grenzen",
+      "Momentaufnahme vom 18. Dezember 2026. Auf LinkedIn posten vor allem das Unternehmen, Partner und Fachleute; Stimmen von Endkund*innen sind selten."
+     ]
+    ]
    }
   }
  }
