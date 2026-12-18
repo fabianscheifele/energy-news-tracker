@@ -911,30 +911,107 @@
       }
      ]
     },
-    "fb": null,
+    "fb": {
+     "posts": 61,
+     "group": 55,
+     "search": 6,
+     "window": "ca. 4.–18. Dezember 2026",
+     "topics": [
+      {
+       "topic": "Heartbeat-KI und Speichersteuerung",
+       "posts": 20,
+       "engagement": 47,
+       "sentiment": -0.36,
+       "pos": 3,
+       "neg": 7,
+       "example": "Heartbeat lädt Speicher teuer statt nachts günstig",
+       "tid": 1
+      },
+      {
+       "topic": "Installation, Mängel und Niederlassungen",
+       "posts": 9,
+       "engagement": 79,
+       "sentiment": -0.09,
+       "pos": 1,
+       "neg": 7,
+       "example": "Niederlassung baut Ventil falsch ein, Stellmotor defekt",
+       "tid": 2
+      },
+      {
+       "topic": "Rechnungen, Netzentgelte und Modul 3 (§14a)",
+       "posts": 11,
+       "engagement": 41,
+       "sentiment": -0.37,
+       "pos": 0,
+       "neg": 6,
+       "example": "Verbraucherbeschwerde wegen fehlender Stromrechnungen",
+       "tid": 3
+      },
+      {
+       "topic": "Support, Tickets und Kündigung",
+       "posts": 5,
+       "engagement": 11,
+       "sentiment": -0.94,
+       "pos": 0,
+       "neg": 4,
+       "example": "Ticketformular lässt sich nicht absenden",
+       "tid": 4
+      },
+      {
+       "topic": "E-Auto, Wallbox und Geräte verbinden",
+       "posts": 7,
+       "engagement": 35,
+       "sentiment": -0.14,
+       "pos": 0,
+       "neg": 1,
+       "example": "Smart Charging lädt E-Auto über Nacht nicht",
+       "tid": 5
+      },
+      {
+       "topic": "Strompreise, Geschäftsmodell und Allgemeines",
+       "posts": 5,
+       "engagement": 39,
+       "sentiment": -0.16,
+       "pos": 0,
+       "neg": 1,
+       "example": "Kritik am investorfinanzierten Wachstum",
+       "tid": 6
+      },
+      {
+       "topic": "Klage gegen Gaskraftwerks-Beihilfen und Kampagnen",
+       "posts": 4,
+       "engagement": 3103,
+       "sentiment": 0.98,
+       "pos": 1,
+       "neg": 0,
+       "example": "Cleanthinking: Schröder klagt gegen Gas-Milliarden (2.600 Reaktionen)",
+       "tid": 7
+      }
+     ]
+    },
     "method": [
      [
-      "Quelle",
-      "LinkedIn-Inhaltssuche nach „1KOMMA5“, sortiert nach Datum, mit Fabians LinkedIn-Zugang im Browser der Claude-App, am 17. Dezember 2026."
-     ],
-     [
-      "Auswahl",
-      "Nur deutschsprachige Beiträge, die das Unternehmen im Text nennen; Beiträge ohne Bezug (z. B. reine Namensnennung in fremden Themen) aussortiert. Zeitraum rund zwei Wochen, weil das Volumen deutlich höher ist als bei Octopus."
-     ],
-     [
-      "Themen und Stimmung",
-      "Von Claude manuell zu Themen gruppiert. Stimmung je Beitrag gegenüber dem Unternehmen: +1 positiv, 0 neutral, −1 negativ; je Thema der Durchschnitt."
-     ],
-     [
-      "Engagement",
-      "Summe aus Reaktionen, Kommentaren und Reposts, wie in der Suchansicht angezeigt; einzelne Werte können fehlen."
+      "LinkedIn",
+      "Inhaltssuche nach „1KOMMA5“, sortiert nach Datum, mit Fabians LinkedIn-Zugang im Browser der Claude-App (2.–17. Dezember 2026). Nur deutschsprachige Beiträge, die das Unternehmen im Text nennen; reine Namensnennungen und Werbelisten aussortiert. Langsam gescrollt, nach einer vorübergehenden Suchpause von LinkedIn am 17. Dezember."
      ],
      [
       "Facebook",
-      "Noch nicht erhoben. LinkedIn hat die Suche nach mehreren Abfragen vorübergehend pausiert; Facebook folgt in einem späteren, langsameren Lauf."
+      "Mit Fabians Facebook-Zugang, ohne Gruppenbeitritt: „1Komma5Grad Nutzergruppe“ (öffentlich, rund 7.600 Mitglieder), neueste Beiträge, rund zwei Wochen zurück (55 Beiträge), plus 6 deutschsprachige Treffer der Facebook-Beitragssuche nach „1komma5“, die nicht aus der Gruppe stammen. Facebook zeigt das Datum einzelner Beiträge nicht zuverlässig an; der Zeitraum ist daher geschätzt. Facebook übersetzt manche Beiträge automatisch; ausgewertet wurde der Inhalt. Mitglieder sind anonymisiert."
+     ],
+     [
+      "Themen und Stimmung",
+      "Von Claude manuell zu Themen gruppiert. Stimmung je Beitrag gegenüber dem Unternehmen: +1 positiv, 0 neutral oder Frage, −1 negativ. LinkedIn: einfacher Durchschnitt je Thema. Facebook: nach Engagement + 1 gewichtet, wie bei Octopus."
+     ],
+     [
+      "Engagement",
+      "Summe aus Reaktionen, Kommentaren und Reposts, wie beim Erfassen angezeigt; einzelne Werte können fehlen oder ungenau sein."
+     ],
+     [
+      "Grenzen",
+      "Momentaufnahme vom 17./18. Dezember 2026. In Nutzergruppen schreiben vor allem Kund*innen mit Fragen und Problemen, das drückt die Stimmung. Auf LinkedIn posten viele Mitarbeitende des Unternehmens selbst."
      ]
     ],
-    "intro": "49 deutschsprachige LinkedIn-Beiträge über 1KOMMA5° aus den letzten zwei Wochen. Facebook folgt."
+    "intro": "49 deutschsprachige LinkedIn-Beiträge und 61 Facebook-Beiträge über 1KOMMA5° aus rund zwei Wochen. Auf LinkedIn sprechen vor allem das Unternehmen und die Fachwelt, auf Facebook vor allem Kund*innen in Nutzergruppen."
    }
   },
   "enpal": {
@@ -1081,30 +1158,95 @@
       }
      ]
     },
-    "fb": null,
+    "fb": {
+     "posts": 41,
+     "window": "ca. 4.–18. Dezember 2026",
+     "topics": [
+      {
+       "topic": "App, Daten und Monitoring",
+       "posts": 5,
+       "engagement": 10,
+       "sentiment": -0.73,
+       "pos": 0,
+       "neg": 4,
+       "example": "App zeigt seit Monaten „keine Daten verfügbar“",
+       "tid": 1
+      },
+      {
+       "topic": "Wärmepumpe: Einbau, Betrieb und Kosten",
+       "posts": 10,
+       "engagement": 75,
+       "sentiment": -0.54,
+       "pos": 1,
+       "neg": 5,
+       "example": "Wärmepumpe verbraucht 80 kWh am Tag",
+       "tid": 2
+      },
+      {
+       "topic": "Enpal One+, Speicher und Erlöse",
+       "posts": 10,
+       "engagement": 32,
+       "sentiment": 0.05,
+       "pos": 1,
+       "neg": 3,
+       "example": "Jahresbilanz 2026 mit Enpal One+ verteidigt das Modell",
+       "tid": 3
+      },
+      {
+       "topic": "Smart Meter, Metrify und Steuerbox",
+       "posts": 4,
+       "engagement": 28,
+       "sentiment": -0.59,
+       "pos": 0,
+       "neg": 3,
+       "example": "Beschwerde bei der Bundesnetzagentur über Metrify",
+       "tid": 4
+      },
+      {
+       "topic": "Service, Erfahrungen und Kündigung",
+       "posts": 9,
+       "engagement": 30,
+       "sentiment": -0.08,
+       "pos": 2,
+       "neg": 4,
+       "example": "Problem per E-Mail und Rückruf schnell gelöst",
+       "tid": 5
+      },
+      {
+       "topic": "Wallbox, E-Auto und Zählerschrank",
+       "posts": 3,
+       "engagement": 3,
+       "sentiment": 0.0,
+       "pos": 0,
+       "neg": 0,
+       "example": "Wallbox entlädt den Speicher beim Laden",
+       "tid": 6
+      }
+     ]
+    },
     "method": [
      [
-      "Quelle",
-      "LinkedIn-Inhaltssuche nach „Enpal“, sortiert nach Datum, mit Fabians LinkedIn-Zugang im Browser der Claude-App, am 17. Dezember 2026."
-     ],
-     [
-      "Auswahl",
-      "Nur deutschsprachige Beiträge, die das Unternehmen im Text nennen; Beiträge ohne Bezug (z. B. reine Namensnennung in fremden Themen) aussortiert. Zeitraum rund zwei Wochen, weil das Volumen deutlich höher ist als bei Octopus."
-     ],
-     [
-      "Themen und Stimmung",
-      "Von Claude manuell zu Themen gruppiert. Stimmung je Beitrag gegenüber dem Unternehmen: +1 positiv, 0 neutral, −1 negativ; je Thema der Durchschnitt."
-     ],
-     [
-      "Engagement",
-      "Summe aus Reaktionen, Kommentaren und Reposts, wie in der Suchansicht angezeigt; einzelne Werte können fehlen."
+      "LinkedIn",
+      "Inhaltssuche nach „Enpal“, sortiert nach Datum, mit Fabians LinkedIn-Zugang im Browser der Claude-App (2.–17. Dezember 2026). Nur deutschsprachige Beiträge, die das Unternehmen im Text nennen; reine Namensnennungen und Werbelisten aussortiert. Langsam gescrollt, nach einer vorübergehenden Suchpause von LinkedIn am 17. Dezember."
      ],
      [
       "Facebook",
-      "Noch nicht erhoben. LinkedIn hat die Suche nach mehreren Abfragen vorübergehend pausiert; Facebook folgt in einem späteren, langsameren Lauf."
+      "Mit Fabians Facebook-Zugang, ohne Gruppenbeitritt: „Enpal: Austausch und Erfahrungen“ (öffentlich, rund 23.000 Mitglieder), neueste Beiträge, rund zwei Wochen zurück (41 Beiträge). Die Beitragssuche lieferte kaum zusätzliche deutsche Beiträge. Facebook zeigt das Datum einzelner Beiträge nicht zuverlässig an; der Zeitraum ist daher geschätzt. Facebook übersetzt manche Beiträge automatisch; ausgewertet wurde der Inhalt. Mitglieder sind anonymisiert."
+     ],
+     [
+      "Themen und Stimmung",
+      "Von Claude manuell zu Themen gruppiert. Stimmung je Beitrag gegenüber dem Unternehmen: +1 positiv, 0 neutral oder Frage, −1 negativ. LinkedIn: einfacher Durchschnitt je Thema. Facebook: nach Engagement + 1 gewichtet, wie bei Octopus."
+     ],
+     [
+      "Engagement",
+      "Summe aus Reaktionen, Kommentaren und Reposts, wie beim Erfassen angezeigt; einzelne Werte können fehlen oder ungenau sein."
+     ],
+     [
+      "Grenzen",
+      "Momentaufnahme vom 17./18. Dezember 2026. In Nutzergruppen schreiben vor allem Kund*innen mit Fragen und Problemen, das drückt die Stimmung. Auf LinkedIn posten viele Mitarbeitende des Unternehmens selbst."
      ]
     ],
-    "intro": "27 deutschsprachige LinkedIn-Beiträge über Enpal aus den letzten zwei Wochen. Facebook folgt."
+    "intro": "27 deutschsprachige LinkedIn-Beiträge und 41 Facebook-Beiträge über Enpal aus rund zwei Wochen. Auf LinkedIn sprechen vor allem das Unternehmen und die Fachwelt, auf Facebook vor allem Kund*innen in Nutzergruppen."
    }
   },
   "tibber": {
@@ -1193,6 +1335,153 @@
      }
     ],
     "historyNote": "Erste Messung am 17. Dezember 2026. Der wöchentliche Lauf ergänzt den Verlauf. Das Trustpilot-Profil tibber.com bündelt Bewertungen aus allen Tibber-Ländern; Kritik betrifft vor allem den Kundenservice und Preisspitzen."
+   },
+   "social": {
+    "li": {
+     "posts": 26,
+     "window": "4.–18. Dezember 2026",
+     "topics": [
+      {
+       "topic": "Tibber-Team erklärt Preisspitzen und dynamischen Tarif",
+       "posts": 6,
+       "engagement": 86,
+       "sentiment": 1.0,
+       "pos": 6,
+       "neg": 0,
+       "example": "Deutschland-Chef: Kunde zahlt im Jahresmittel 28,67 ct statt 35+ ct im Festpreis",
+       "tid": 1
+      },
+      {
+       "topic": "Dunkelflaute: Rekordpreise aus Sicht von Kunden und Fachleuten",
+       "posts": 6,
+       "engagement": 228,
+       "sentiment": 0.17,
+       "pos": 1,
+       "neg": 0,
+       "example": "Hausakku lud in den günstigsten Stunden, Abendspitze über 1 €/kWh umgangen",
+       "tid": 2
+      },
+      {
+       "topic": "Smart-Meter-Initiative mit Octopus, Rabot und Ostrom",
+       "posts": 4,
+       "engagement": 105,
+       "sentiment": 1.0,
+       "pos": 4,
+       "neg": 0,
+       "example": "In Berlin ist nur jeder 32. Zähler ein Smart Meter",
+       "tid": 3
+      },
+      {
+       "topic": "Kritik an Kosten, Ladeempfehlungen und Preiserhöhung",
+       "posts": 4,
+       "engagement": 33,
+       "sentiment": -0.75,
+       "pos": 0,
+       "neg": 3,
+       "example": "Kunde zahlte im November 43 statt geplanter 27 ct/kWh und wechselt",
+       "tid": 4
+      },
+      {
+       "topic": "Markenbekanntheit, Podcast und Personalien",
+       "posts": 4,
+       "engagement": 113,
+       "sentiment": 0.5,
+       "pos": 2,
+       "neg": 0,
+       "example": "Tibber unter den Top-10-Google-Suchtrends Energie 2026",
+       "tid": 5
+      },
+      {
+       "topic": "Smart Home und Installateurs-Partner",
+       "posts": 2,
+       "engagement": 4,
+       "sentiment": 0.0,
+       "pos": 0,
+       "neg": 0,
+       "example": "Installateure im Markenmix: Tibber sucht Partner",
+       "tid": 6
+      }
+     ]
+    },
+    "fb": {
+     "posts": 27,
+     "window": "ca. 4.–18. Dezember 2026",
+     "topics": [
+      {
+       "topic": "Preisspitzen und Dunkelflaute im dynamischen Tarif",
+       "posts": 7,
+       "engagement": 1121,
+       "sentiment": -0.97,
+       "pos": 1,
+       "neg": 4,
+       "example": "„So langsam verliere ich den Glauben an Tibber“ bei Preisen von morgen",
+       "tid": 1
+      },
+      {
+       "topic": "Preiserhöhung und Wechsel zum Festpreis",
+       "posts": 7,
+       "engagement": 1057,
+       "sentiment": -0.92,
+       "pos": 1,
+       "neg": 5,
+       "example": "Nach zwei Jahren zurück zum Festpreis (900 Reaktionen)",
+       "tid": 2
+      },
+      {
+       "topic": "Positive Erfahrungen mit Speicher und Smart Charging",
+       "posts": 4,
+       "engagement": 35,
+       "sentiment": 1.0,
+       "pos": 4,
+       "neg": 0,
+       "example": "Speicher lädt automatisch günstig und überbrückt Spitzen",
+       "tid": 3
+      },
+      {
+       "topic": "Pulse, Smart Meter und Technik",
+       "posts": 5,
+       "engagement": 13,
+       "sentiment": -0.44,
+       "pos": 0,
+       "neg": 1,
+       "example": "Pulse zeigt am neuen Smart Meter keine Daten",
+       "tid": 4
+      },
+      {
+       "topic": "Support und Kündigung",
+       "posts": 4,
+       "engagement": 19,
+       "sentiment": -0.87,
+       "pos": 0,
+       "neg": 3,
+       "example": "Seit zwei Wochen keine Antwort vom Support",
+       "tid": 5
+      }
+     ]
+    },
+    "method": [
+     [
+      "LinkedIn",
+      "Inhaltssuche nach „Tibber“, sortiert nach Datum, mit Fabians LinkedIn-Zugang im Browser der Claude-App (4.–18. Dezember 2026). Nur deutschsprachige Beiträge, die das Unternehmen im Text nennen; reine Namensnennungen und Werbelisten aussortiert. Langsam gescrollt, nach einer vorübergehenden Suchpause von LinkedIn am 17. Dezember."
+     ],
+     [
+      "Facebook",
+      "Mit Fabians Facebook-Zugang, ohne Gruppenbeitritt: „Tibber Deutschland Community“ (öffentlich, rund 22.000 Mitglieder), neueste Beiträge, rund zwei Wochen zurück (27 Beiträge). Facebook zeigt das Datum einzelner Beiträge nicht zuverlässig an; der Zeitraum ist daher geschätzt. Facebook übersetzt manche Beiträge automatisch; ausgewertet wurde der Inhalt. Mitglieder sind anonymisiert."
+     ],
+     [
+      "Themen und Stimmung",
+      "Von Claude manuell zu Themen gruppiert. Stimmung je Beitrag gegenüber dem Unternehmen: +1 positiv, 0 neutral oder Frage, −1 negativ. LinkedIn: einfacher Durchschnitt je Thema. Facebook: nach Engagement + 1 gewichtet, wie bei Octopus."
+     ],
+     [
+      "Engagement",
+      "Summe aus Reaktionen, Kommentaren und Reposts, wie beim Erfassen angezeigt; einzelne Werte können fehlen oder ungenau sein."
+     ],
+     [
+      "Grenzen",
+      "Momentaufnahme vom 17./18. Dezember 2026. In Nutzergruppen schreiben vor allem Kund*innen mit Fragen und Problemen, das drückt die Stimmung. Auf LinkedIn posten viele Mitarbeitende des Unternehmens selbst."
+     ]
+    ],
+    "intro": "26 deutschsprachige LinkedIn-Beiträge und 27 Facebook-Beiträge über Tibber aus rund zwei Wochen. Auf LinkedIn sprechen vor allem das Unternehmen und die Fachwelt, auf Facebook vor allem Kund*innen in Nutzergruppen."
    }
   },
   "mobilityhouse": {
