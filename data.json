@@ -63,6 +63,11 @@
      "stance": "Mehr Strom statt Gas im Wärmemarkt, gesteuert nach Preis.",
      "services": "Smart-Home-Steuerung von Wärmepumpen über die App.",
      "message": "\"Heizen mit Strom, wenn er günstig ist, spart Gas und Geld.\""
+    },
+    "mobilityhouse": {
+     "stance": "Flexible Speicher und E-Autos senken den Bedarf an fossiler Reserve im Winter.",
+     "services": "Vermarktung von Großspeichern und V2G-Flotten am Strommarkt.",
+     "message": "\"Jede Batterie, die am Netz hängt, macht uns ein Stück unabhängiger von Gas im Kraftwerk.\""
     }
    }
   },
@@ -120,6 +125,11 @@
      "stance": "Dynamische Tarife lohnen sich übers Jahr, aber nur mit Steuerung. Offen über Preisspitzen sprechen.",
      "services": "Stundentarif, Pulse, automatische Steuerung von E-Auto und Wärmepumpe, Preisalarme in der App.",
      "message": "\"An einzelnen Tagen ist Strom teuer, übers Jahr sparen gesteuerte Haushalte. Unsere App sagt Ihnen, wann.\" Hinweis: Presse und Trustpilot thematisieren die Dezember-Spitzen; Kommunikation muss ehrlich sein."
+    },
+    "mobilityhouse": {
+     "stance": "Die Dunkelflaute zeigt den Wert von Flexibilität: Speicher und E-Autos verschieben Strom in teure Stunden.",
+     "services": "Multi-Market-Trading für Batteriespeicher; V2G mit Mercedes und Elli.",
+     "message": "\"In Stunden mit Rekordpreisen liefern angesteckte E-Autos Strom zurück, und ihre Besitzer verdienen daran.\""
     }
    }
   },
@@ -183,6 +193,11 @@
      "stance": "Mehr Wind und Sonne machen Börsenstrom öfter günstig, davon profitieren dynamische Kund*innen.",
      "services": "Stundentarif, Solar- und Speicher-Integration in der App.",
      "message": "\"Jede neue Solaranlage macht die Mittagsstunden günstiger, und unsere Kund*innen bekommen das direkt.\""
+    },
+    "mobilityhouse": {
+     "stance": "Neue Regeln für Erneuerbare müssen Speicher und bidirektionales Laden mitdenken; die MiSpeL-Umsetzung muss schnell kommen.",
+     "services": "Speichervermarktung, V2G-Paket, Home Energy Solution mit PV.",
+     "message": "\"Zwei Millionen bidirektionale Autos könnten fast die Hälfte der Abregelung von Ökostrom vermeiden.\""
     }
    }
   },
@@ -246,6 +261,11 @@
      "stance": "Transparente Börsenpreise statt intransparenter Preisbriefe.",
      "services": "Monatlich kündbarer Stundentarif, Preisanzeige in Echtzeit.",
      "message": "\"Bei uns gibt es keinen Preisbrief, Sie sehen jeden Tag, was Strom kostet.\""
+    },
+    "mobilityhouse": {
+     "stance": "Wer sein E-Auto am Netz lässt, kann steigende Strompreise ausgleichen.",
+     "services": "V2G-Bonus pro angesteckter Stunde über die Partner Mercedes und Elli.",
+     "message": "\"Ihr E-Auto kann einen Teil der Preiserhöhung zurückverdienen: über 500 Euro im Jahr allein fürs Anstecken.\""
     }
    }
   },
@@ -309,6 +329,11 @@
      "stance": "Zeitvariable Netzentgelte und dynamischer Tarif gehören zusammen.",
      "services": "Steuerung nach §14a über App und Pulse, E-Auto-Laden zu Hause (eigene Umfrage).",
      "message": "\"Doppelt sparen: günstige Börsenstunden und günstige Netzzeiten automatisch kombiniert.\""
+    },
+    "mobilityhouse": {
+     "stance": "Steigende Netzentgelte machen intelligentes Lade- und Lastmanagement für Betriebe wichtiger.",
+     "services": "ChargePilot für Depots: vermeidet Lastspitzen und nutzt knappe Netzanschlüsse aus.",
+     "message": "\"Lastspitzen kosten Netzentgelt. ChargePilot lädt Ihre Flotte so, dass der Anschluss reicht und die Rechnung sinkt.\""
     }
    }
   }
@@ -1168,6 +1193,124 @@
      }
     ],
     "historyNote": "Erste Messung am 17. Dezember 2026. Der wöchentliche Lauf ergänzt den Verlauf. Das Trustpilot-Profil tibber.com bündelt Bewertungen aus allen Tibber-Ländern; Kritik betrifft vor allem den Kundenservice und Preisspitzen."
+   }
+  },
+  "mobilityhouse": {
+   "name": "The Mobility House",
+   "short": "Mobility House",
+   "profile": "Vermarktung von Flexibilität aus Batteriespeichern und E-Autos (Vehicle-to-Grid), Energiehandel, Lade- und Energiemanagement ChargePilot für Depots",
+   "window": "18. November – 18. Dezember 2026",
+   "headline": "The Mobility House: V2G-Partner von Mercedes und VW, und neu im Depotladen für E-Lkw.",
+   "lede": "Nach Mercedes setzt auch VW mit Elli beim bidirektionalen Laden auf The Mobility House als Vermarkter. Die Fachpresse lobt das Erlösmodell, sieht aber Monate Verzug bei den Netzbetreibern. Diese Woche folgt eine Partnerschaft mit Depotcharge für Logistikflotten. Anfang November hat Peter Dworak den Chefposten von Marcus Fendt übernommen. Auf Trustpilot liegt das Unternehmen bei 3,4, mit Kritik an Service und Reklamationen.",
+   "news": [
+    {
+     "date": "2026-12-17",
+     "title": "Depotladen: The Mobility House Solutions und Depotcharge kooperieren bei der Elektrifizierung von Logistikflotten",
+     "source": "Logistra",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQkpCVXR6MFd3LWN3LTJoT2JDV04yVVl2MTFZWi1hbFZwTEctakk0S3VnWTVGUXAySjE1Q2pFNzJtUEtnQ1k5X1c4cHNnS0pmendxZ0hrTVZCaVlqZXFVOExIVUdIWS1VUWRsMmpwaVBEX0pEQklsRDZQMXhOa245V2FqWVVydUJtLTVDWFVqekZrYWVWZ3lSVTVvQWtxYnlud0FuVkVERkRaMjN1TVZHZDNMZzhOTVV0bEFDT0hINzdZbndxOTQ4dHBCMlBhanhrMlJuVTB0MGRLT1lNeHc?oc=5",
+     "type": "Fachpresse",
+     "summary": "The Mobility House Solutions und Depotcharge verbinden ihre Angebote für Speditionen: The Mobility House plant, baut und betreibt Ladeinfrastruktur an Logistikstandorten, inklusive Abrechnung, Überwachung rund um die Uhr und dem Lade- und Energiemanagement ChargePilot, das Lastspitzen vermeidet und PV sowie Batteriespeicher einbindet. Depotcharge vermarktet freie Ladepunkte über einen digitalen Marktplatz an andere E-Lkw-Flotten. Kunden beider Firmen sollen die Leistungen des Partners nutzen können. Ziel ist eine höhere Auslastung und bessere Wirtschaftlichkeit der Depots.",
+     "pro": "Komplettangebot für die Elektrifizierung von Lkw-Flotten; ChargePilot als Lösung für knappe Netzanschlüsse.",
+     "con": ""
+    },
+    {
+     "date": "2026-12-18",
+     "title": "Mobility House Solutions und Depotcharge kooperieren",
+     "source": "VerkehrsRundschau",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQanhXQkJGWXRqbF9LU0Z1dmd0QlpGT1F6S3dILUpZWWNSRW5UZUp4dG54emFRWlJsOGNRbllpTFJrM3RkV2ZqMWlyb2FFekhfZHQ0S1hpWXdrbmNvZ0JsX2hsdWc3a3V1ckg3a2ktNl93MURDZVhTaUwyY0piZ1RpN0tXdi1xRVJvdmZyNW5ySThpeTRwSEd2dmZsdHZWOTlqRnFtY2cyNTAybFRHQnFnVjN5QUpzVEJ5LUE?oc=5",
+     "type": "Fachpresse · Zusammenfassung aus Überschrift",
+     "summary": "Die VerkehrsRundschau meldet die Partnerschaft mit Depotcharge zum Laden von E-Lkw an Logistikdepots.",
+     "pro": "Breite Resonanz in der Logistik-Fachpresse.",
+     "con": ""
+    },
+    {
+     "date": "2026-12-18",
+     "title": "Depotladen: Ladeinfrastruktur leichter aufbauen – mit The Mobility House Solutions und Depotcharge",
+     "source": "TRANSPORT",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX0JEMlYwVnpVVnRHT3BDNDVMWjE4MDBJZUFVbmhJS3cxcU5EUDI2OVlCWWhRNHFqTnVMaHZaQVJXNmxadG9kM2tJekJVN1JOVDZNc0lDd093S0Fva0FYMUJUYlNpYWFMcVlXd1RNekhVaVBhcnBQTjZNZHFycXFMbXZOaDVXNFZFeXNyNTJqdGFMVVExc3NCWXdoMmJmTjhSeTlIXzJjUWZSeHl6LTV4RE9CMDd4UWw3alFEWVQzdFctcHBjZWFQWFlfVi0xMUdBenc?oc=5",
+     "type": "Fachpresse · Zusammenfassung aus Überschrift",
+     "summary": "Auch die Zeitung TRANSPORT berichtet über die Kooperation und stellt den einfacheren Aufbau von Ladeinfrastruktur in den Vordergrund.",
+     "pro": "Positioniert The Mobility House als Partner für den Depotladen-Markt.",
+     "con": ""
+    },
+    {
+     "date": "2026-11-29",
+     "title": "Mercedes ermöglicht V2G: So verdienen E-Autos Geld am Strommarkt",
+     "source": "Motorsport-Total.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQWhVUy1paTcxODFlVElRY1pUVHEtWFhXUjhiOTBpOW5jcXBxRF9mcTBKdlNkamhoYVp1dnJRTF9qTWo1VzVGUWFHRjA1UWVGcGtNaC1zcWpSVGxySzc5SVdTVGpieGt2V2ZQUDZ2ZUhydFlRc2hieno3RFRZMU9HVjNXTjVWWkNJVHVzaDB1cFQxRm41Wml1VXotVE1ZVDRFWjJxaTJZM0dCSHJyYW1rWGNHVEFCemM?oc=5",
+     "type": "Publikumsmedium · Zusammenfassung aus Überschrift",
+     "summary": "Ratgeber zum V2G-Angebot von Mercedes, das gemeinsam mit The Mobility House Energy vermarktet wird: E-Autos verdienen Geld am Strommarkt.",
+     "pro": "Das Erlösversprechen für Privatkunden erreicht ein breites Auto-Publikum.",
+     "con": ""
+    },
+    {
+     "date": "2026-11-27",
+     "title": "So weit sind wir mit dem BiDi-Laden wirklich",
+     "source": "Elektroauto-News",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RTkJKUEgybmxrelB3NnVSYXczaWtWUzBIbzFjS1M1X2gydENSSE9Kc3dwVDNzbHZzclhvMnoxUWZFX3ZFR1FDcnR2SkNiT2FzVk5wcFBhR1RPdXlZZkt5V1hPZWp6TXNfUmQ2SERBVzJUc0ViSktzdF9R?oc=5",
+     "type": "Fachpresse · Zusammenfassung aus Überschrift",
+     "summary": "Bestandsaufnahme zum bidirektionalen Laden in Deutschland, in der The Mobility House als einer der Anbieter vorkommt.",
+     "pro": "",
+     "con": ""
+    },
+    {
+     "date": "2026-11-26",
+     "title": "Mercedes startet V2G: GLC und C-Klasse können Strom ins Netz zurückspeisen",
+     "source": "InsideEVs",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92b25fb3A2S1dBQ3RQTjhpTExhdkVpaF9mOEY5NDZPcVlEc3hhRDhUU0ptZ0VkZ0FzcjI0NDVXUXIzakVmY2JDWUdrQ0Z3M05mTUo4TTFxQmVTQkNubUdYTzJOckJGektOZ2RpcA?oc=5",
+     "type": "Fachpresse",
+     "summary": "Mercedes und The Mobility House Energy bieten V2G als Paket an: die DC-Wallbox ChargeLine BiDi von The Mobility House, eine App und den Tarif Intelligent Pro Eco. Jede angesteckte Stunde wird vergütet; bei zwölf Stunden am Tag sind über 500 Euro Bonus im Jahr möglich. Die ersten 500 Kunden zahlen 1.990 statt 2.990 Euro für die Wallbox. Laut einer gemeinsamen Analyse könnten zwei Millionen bidirektionale Autos fast die Hälfte der Abregelung von Ökostrom vermeiden. Ein Experte von The Mobility House rechnet mit mindestens einem halben Jahr, bis Netzbetreiber die MiSpeL-Regeln umgesetzt haben.",
+     "pro": "Klares Erlösversprechen und Rolle als Technologiepartner von Mercedes.",
+     "con": "Netzbetreiber brauchen noch Monate; dieselbe Wallbox wird auch bei VW eingesetzt, das Angebot ist also nicht exklusiv."
+    },
+    {
+     "date": "2026-11-26",
+     "title": "Bidirektionales Laden: Die MiSpeL-Verordnung steht, jetzt sind die Netzbetreiber am Zug",
+     "source": "Automobilwoche",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUTZHWTdwbXhMbjZUZUN0RkxremhEYnBXd0ZLa0ZHekFNOHIyMjdkaWFHZFdPcl8yak84U0lJS3pfVTFhejhJa0k0clU5a25SYmlwUm5uQUw0SEpCZW8yck10SEhjS05KcmIyNzYzQjBjWFgyRGtySEZiZktrUDdsRWxfWGNOZlhtM3l3cXljWDlQUlAtR1M4Y3hPYWNGell3RVFXNTdZU0kxM2M?oc=5",
+     "type": "Wirtschaftspresse (Paywall) · Zusammenfassung aus Teaser und Zitat bei InsideEVs",
+     "summary": "Mit der MiSpeL-Festlegung steht der Rahmen für Vehicle-to-Grid; nun müssen über 850 Netzbetreiber die Regeln in ihre Systeme übernehmen. Ein Experte von The Mobility House schätzt das auf mindestens ein halbes Jahr und erwartet langfristig AC-Wallboxen.",
+     "pro": "The Mobility House wird als Experte für V2G-Regulierung zitiert.",
+     "con": "Verzögerung beim Netzbetreiber bremst das Kerngeschäft V2G."
+    },
+    {
+     "date": "2026-11-24",
+     "title": "VW und Elli starten V2G-Angebot: Bidi-Wallbox kostet 1.995 Euro",
+     "source": "electrive.net",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXFad2Q3dDVuR25yc3NpN1IteGgyTjJjTndabVY5U0wxSWs1eHFvUEdtdHJibzRfMlVyUmhlcHNLR0NjOElmYWkzRDYzSVRuWW5oVlpxUGdMQVh3MC1zUVV4bDROeTA2WHM3M21pUmpQWFVEUko3ODU5aE82Nk1YOU5DUG43ZVN1VnJvMjR3aUJjRWFjRWhtbkxCXzh6WnpudGc?oc=5",
+     "type": "Fachpresse",
+     "summary": "Volkswagen und seine Energietochter Elli starten im Dezember ein V2G-Paket für VW, VW Nutzfahrzeuge, Cupra und Skoda. Die DC-Wallbox kostet 1.995 Euro; pro angesteckter Stunde gibt es 24 Cent, bis zu 720 Euro im ersten Jahr. Später sollen 40 Cent pro zurückgespeister Kilowattstunde folgen. Um die gebündelten Autobatterien am Strommarkt zu steuern, arbeitet Elli mit The Mobility House zusammen. Rund 360.000 Fahrzeuge in Deutschland sind technisch vorbereitet.",
+     "pro": "The Mobility House vermarktet nach Mercedes nun auch die V2G-Flexibilität des VW-Konzerns.",
+     "con": ""
+    },
+    {
+     "date": "2026-11-24",
+     "title": "Start des ersten Vehicle-to-Grid-Ladeprodukts für den Volumenmarkt",
+     "source": "Volkswagen Group",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVklWTE45Sm5PaVJRVzVDUVg5SkZTTTU4ZElKT0ZPeFh2eFVNSHJrM1NXZ1N2VXdIR2ZaVktpaUVtdTBTNk56WHBDOE84ZElxU0hHQXJzNzNLaUFGM0VfdW1jSkRPR01tY093MWZzVVJ1dWpTanpvM1BwRjBsa042NFRQSFRJc1hRaFZCUmRBUHh6eG83RUFrbmJqZ3Z0VXhVMEtqVUhYSU8wT09XSmp4dUJXeU5qVGI4cC1ZekJMTk03UjhhNmFz?oc=5",
+     "type": "Pressemitteilung (Volkswagen) · Zusammenfassung aus Überschrift",
+     "summary": "Volkswagen kündigt das erste V2G-Ladeprodukt für den Volumenmarkt an; The Mobility House ist als Vermarktungspartner von Elli beteiligt.",
+     "pro": "Partner im ersten V2G-Massenprodukt eines großen Autokonzerns.",
+     "con": ""
+    }
+   ],
+   "reviews": {
+    "sources": [
+     {
+      "name": "Trustpilot",
+      "url": "https://de.trustpilot.com/review/mobilityhouse.com",
+      "score": 3.4,
+      "count": 204,
+      "note": "Profil mobilityhouse.com, vor allem Wallbox-Käufe"
+     }
+    ],
+    "history": [
+     {
+      "date": "2026-12-18",
+      "Trustpilot": 3.4
+     }
+    ],
+    "historyNote": "Erste Messung am 18. Dezember 2026. Der wöchentliche Lauf ergänzt den Verlauf. Die Bewertungen betreffen vor allem Wallbox-Bestellungen und Service, nicht das Energiegeschäft mit Geschäftskunden."
    }
   }
  }

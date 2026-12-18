@@ -131,8 +131,8 @@ parts.append(topic_table(f'LinkedIn · {S["li"]["posts"]} Beiträge', S["li"]))
 parts.append(topic_table(f'Facebook · {S["fb"]["posts"]} Beiträge', S["fb"]))
 
 # 5. Weitere Unternehmen (Unternehmensauswahl im Dashboard)
-BRANDS = {"1komma5": "#141414", "enpal": "#0a1f44", "tibber": "#0b1f3a"}
-ACCENTS = {"1komma5": "#2ed3b0", "enpal": "#ffd400", "tibber": "#23b0e6"}
+BRANDS = {"1komma5": "#141414", "enpal": "#0a1f44", "tibber": "#0b1f3a", "mobilityhouse": "#000022"}
+ACCENTS = {"1komma5": "#2ed3b0", "enpal": "#ffd400", "tibber": "#23b0e6", "mobilityhouse": "#9a9aff"}
 for cid, C in (D.get("companies") or {}).items():
     bg, acc = BRANDS.get(cid, BRAND), ACCENTS.get(cid, "#f050f8")
     rv = " · ".join(f'{E(r["name"])} {num(r["score"])} ({num(r["count"],0)} Bewertungen)' for r in C["reviews"]["sources"] if r.get("score") is not None)

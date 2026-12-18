@@ -1,6 +1,6 @@
 # Energy News Tracker – neue Energieanbieter in Deutschland
 
-Nachrichten und Feedback-Dashboard für neue Energieanbieter in Deutschland (Octopus Energy, 1KOMMA5°, Enpal, Tibber):
+Nachrichten und Feedback-Dashboard für neue Energieanbieter in Deutschland (Octopus Energy, 1KOMMA5°, Enpal, Tibber, The Mobility House):
 
 - Top 5 Themen im deutschen Energiemarkt der Woche, mit weiteren Quellen und Kommunikationsvorschlägen
 - Das gewählte Unternehmen in den Medien, mit Zusammenfassung und Stimmung (+/−)
@@ -17,7 +17,7 @@ Lokal ansehen: `index.html` einfach per Doppelklick öffnen. Die Daten kommen da
 
 ## Unternehmensauswahl
 
-Oben im Dashboard wählt man das Unternehmen: Octopus Energy Deutschland, 1KOMMA5°, Enpal oder Tibber. Mit dem Unternehmen wechseln die Kommunikationsvorschläge zu den Marktthemen, die Medienanalyse und das Kundenfeedback. Ein Link wie `index.html#enpal` öffnet direkt die Enpal-Ansicht.
+Oben im Dashboard wählt man das Unternehmen: Octopus Energy Deutschland, 1KOMMA5°, Enpal, Tibber oder The Mobility House. Mit dem Unternehmen wechseln die Kommunikationsvorschläge zu den Marktthemen, die Medienanalyse und das Kundenfeedback. Ein Link wie `index.html#enpal` öffnet direkt die Enpal-Ansicht.
 
 In `data.json` liegen die Octopus-Daten wie bisher unter `octopus`, `reviews` und `social`; weitere Unternehmen stehen unter `companies.<id>` (`news`, `reviews`, `headline`, `lede`), ihre Kommunikationsvorschläge unter `market[].commsBy.<id>`. Ein neues Unternehmen braucht nur einen Eintrag in `companies` und je Marktthema einen in `commsBy`. Social Media gibt es bisher nur für Octopus.
 
