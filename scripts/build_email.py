@@ -154,6 +154,7 @@ for cid, C in (D.get("companies") or {}).items():
         parts.append(f'<tr><td style="padding-top:8px;{F}font-size:12px;color:{INK};line-height:1.45"><b>Mögliche Botschaften zu den Top-5-Themen</b> <span style="color:{MUTED}">(Vorschlag von Claude)</span><ul style="margin:4px 0 0 18px;padding:0">{msgs}</ul></td></tr>')
 
 parts.append(f'<tr><td style="padding:26px 0 8px;{F}font-size:11px;color:{MUTED};line-height:1.5">'
+             "<b>Hinweis:</b> Nur zur Veranschaulichung. Die Daten stammen aus öffentlich zugänglichen Quellen; der Autor übernimmt keine Gewähr für Richtigkeit, Vollständigkeit oder Aktualität. "
              "Zusammenfassungen, Stimmungen und Kommunikationsvorschläge hat Claude erstellt; bitte stichprobenartig prüfen. "
              "Die Kommunikationsvorschläge sind keine offiziellen Positionen der Unternehmen. "
              "Rohdaten als Excel im Repo energy-news-tracker unter exports/.</td></tr>")
