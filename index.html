@@ -25,7 +25,7 @@ header p{max-width:70ch;margin:0;color:var(--bandtxt)}
 .kpi b{display:block;font-size:34px;line-height:1.1;font-weight:800}
 .kpi span{font-size:14px;color:var(--bandtxt)}
 .kpi.hot{background:var(--acc);color:var(--onacc)}.kpi.hot span{color:var(--onacc)}
-nav.scroll{display:flex;gap:18px;white-space:nowrap;padding:12px 20px;max-width:1240px;margin:0 auto;font-weight:600}
+nav.scroll{display:flex;gap:18px;white-space:nowrap;overflow-x:auto;scrollbar-width:none;padding:12px 20px;max-width:1240px;margin:0 auto;font-weight:600}
 nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 section{padding:34px 0;border-top:1px solid var(--line)}
 h2{font-size:28px;line-height:1.15;margin:0 0 6px}
@@ -66,7 +66,8 @@ details{margin-top:12px}summary{cursor:pointer;font-weight:600;min-height:44px;d
 .alt{margin-top:10px;font-size:14px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}.alt b{margin-right:2px}.alt a{display:inline-block;padding:3px 10px;border:1px solid var(--line);border-radius:14px;text-decoration:none;background:var(--bg)}.alt a:hover{border-color:var(--acc)}
 footer{padding:26px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 pre,.scroll{overflow-x:auto}.scroll a{flex:none}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:5.5em;text-align:start;width:auto!important}.stack td::before{content:attr(data-l);float:inline-start;width:5em;margin-inline-start:-5.5em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:4px 0;text-align:start;width:auto!important}.stack td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;letter-spacing:.02em;color:var(--mute);margin-bottom:1px}.stack td:empty{display:none}}
+@media(max-width:600px){ol.mk li{grid-template-columns:26px minmax(0,1fr);gap:8px;padding:14px 12px}.rk{font-size:22px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi{padding:12px}.kpi b{font-size:28px}.kpi span{overflow-wrap:anywhere;font-size:13px}table:not(.stack){display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.tm div{padding:5px 6px;font-size:12px}.tm b{font-size:13px}h1{overflow-wrap:anywhere;hyphens:auto;font-size:27px}#pick{gap:6px}#pick button{padding:6px 12px;font-size:14px}#pick>span:first-child{width:100%}.share{margin-left:0;width:100%}.share button{width:100%}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
 <header><div class="w">
@@ -162,7 +163,7 @@ const cleanHist=h=>(Array.isArray(h)?h:[]).map(r=>{const o={date:String(r.date||
   const t0=new Date(H[0].date),t1=new Date(H[H.length-1].date),span=Math.max(t1-t0,1);
   const x=d=>H.length>1?L+(new Date(d)-t0)/span*(W-L-R):L+(W-L-R)/2,y=v=>T+(hi-v)/(hi-lo)*(Ht-T-B);
   const step=(hi-lo)>1?.5:.25;let s='';for(let v=lo;v<=hi+.001;v+=step)s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${v.toFixed(2).replace(/0$/,'')}</text>`;
-  H.forEach(r=>s+=`<text x="${x(r.date)}" y="${Ht-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${fmt(r.date)}</text>`);
+  {let last=-1e9;const xs=H.map(r=>x(r.date));H.forEach((r,j)=>{const xx=xs[j];if(xx-last<58&&j<H.length-1)return;if(j===H.length-1&&xx-last<58&&last>-1e9){s=s.replace(/<text data-xl[^>]*>[^<]*<\/text>$/,'')}s+=`<text data-xl x="${xx}" y="${Ht-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${fmt(r.date)}</text>`;last=xx})}
   const ends=[];names.forEach(n=>{const pts=H.filter(r=>r[n]!=null).map(r=>[x(r.date),y(r[n])]);if(!pts.length)return;
    if(pts.length>1)s+=`<polyline fill="none" stroke="${cols[n]}" stroke-width="2" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
    pts.forEach(p=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="${cols[n]}" stroke="var(--bg)" stroke-width="2"/>`);
@@ -184,14 +185,14 @@ const cleanHist=h=>(Array.isArray(h)?h:[]).map(r=>{const o={date:String(r.date||
  // Treemaps
  const col=v=>{const a=v<0?[229,72,77]:[242,201,76],b=v<0?[242,201,76]:[46,158,91],t=v<0?v+1:v;return `rgb(${a.map((x,i)=>Math.round(x+(b[i]-x)*t)).join(',')})`};
  const tmData={tmli:[],tmfb:[]};
- const mk=tm=>()=>{const TT=tmData[tm.id];if(!TT.length){tm.innerHTML=tm.dataset.empty?`<p class="empty" style="position:static">${E(tm.dataset.empty)}</p>`:'';return}const W=tm.clientWidth,Hh=tm.clientHeight,items=TT.filter(t=>t.engagement>0).map(t=>({...t,v:t.engagement}));
+ const mk=tm=>()=>{const TT=tmData[tm.id];if(!TT.length){tm.innerHTML=tm.dataset.empty?`<p class="empty" style="position:static">${E(tm.dataset.empty)}</p>`:'';return}const W=tm.clientWidth,Hh=tm.clientHeight,items=TT.map(t=>({...t,v:t.engagement+1}));
    const tot=items.reduce((a,b)=>a+b.v,0);items.forEach(i=>i.a=i.v/tot*W*Hh);
    const out=[];let x=0,y=0,w=W,h=Hh,row=[],rest=items.slice();
    const worst=(r,s)=>{const sum=r.reduce((a,b)=>a+b.a,0);return Math.max(...r.map(i=>Math.max(s*s*i.a/(sum*sum),sum*sum/(s*s*i.a))))};
    const place=r=>{const sum=r.reduce((a,b)=>a+b.a,0);if(w>=h){const cw=sum/h;let cy=y;r.forEach(i=>{const ch=i.a/cw;out.push([i,x,cy,cw,ch]);cy+=ch});x+=cw;w-=cw}else{const rh=sum/w;let cx=x;r.forEach(i=>{const cw=i.a/rh;out.push([i,cx,y,cw,rh]);cx+=cw});y+=rh;h-=rh}};
    while(rest.length){const it=rest[0],s=Math.min(w,h);if(!row.length||worst(row.concat(it),s)<=worst(row,s)){row.push(it);rest.shift()}else{place(row);row=[]}}
    if(row.length)place(row);
-   tm.innerHTML=out.map(([i,l,t,ww,hh])=>{const big=ww>170&&hh>100;return `<div style="left:${l}px;top:${t}px;width:${ww}px;height:${hh}px;background:${col(i.sentiment)}" title="${E(i.topic)}: ${i.posts} Beiträge, Engagement ${i.engagement}, Stimmung ${i.sentiment>0?'+':''}${i.sentiment}"><b>${E(i.topic)}</b>${ww>90&&hh>50?`${i.posts} Beiträge · ${i.engagement.toLocaleString('de-DE')} Interaktionen`:''}${big&&i.example?`<br>Stimmung ${i.sentiment>0?'+':''}${i.sentiment.toFixed(2).replace('.',',')}<br><span style="opacity:.85">z. B. ${E(i.example||'')}</span>`:''}</div>`}).join('')};
+   tm.innerHTML=out.map(([i,l,t,ww,hh])=>{const big=ww>170&&hh>100;return `<div style="left:${l}px;top:${t}px;width:${ww}px;height:${hh}px;background:${col(i.sentiment)}" title="${E(i.topic)}: ${i.posts} Beiträge, Engagement ${i.engagement}, Stimmung ${i.sentiment>0?'+':''}${i.sentiment}">${ww>44&&hh>26?`<b>${E(i.topic)}</b>`:''}${ww>90&&hh>50?`${i.posts} Beiträge · ${i.engagement.toLocaleString('de-DE')} Interaktionen`:''}${big&&i.example?`<br>Stimmung ${i.sentiment>0?'+':''}${i.sentiment.toFixed(2).replace('.',',')}<br><span style="opacity:.85">z. B. ${E(i.example||'')}</span>`:''}</div>`}).join('')};
  const tmDraw={};for(const id of ['tmli','tmfb']){const el=$(id);tmDraw[id]=mk(el);new ResizeObserver(tmDraw[id]).observe(el)}
 
  const render=()=>{
@@ -203,7 +204,7 @@ const cleanHist=h=>(Array.isArray(h)?h:[]).map(r=>{const o={date:String(r.date||
   const avg=rated.length?(rated.reduce((a,s)=>a+s.score,0)/rated.length).toFixed(1).replace('.',','):'—';
   $('stamp').textContent='Nachrichten und Feedback-Dashboard · '+C.name+' · Stand '+fmt(D.updated)+' 2026';
   $('head').textContent=C.headline;$('lede').textContent=C.lede;
-  $('kpis').innerHTML=[[D.market[0].coverage+'+','Artikel zu Gasspeichern diese Woche',1],[N.length,C.short+'-Erwähnungen in 30 Tagen'],[earned,'davon redaktionell (ohne Pressemitteilung/Sponsored)'],[neg,'mit negativen Punkten'],[avg+' ★',rated.length>1?'Durchschnitt auf '+rated.length+' Portalen':'auf '+(rated[0]?.name||'—')]].map(k=>`<div class="kpi${k[2]?' hot':''}"><b>${E(k[0])}</b><span>${E(k[1])}</span></div>`).join('');
+  $('kpis').innerHTML=[[D.market[0].coverage+'+','Artikel zu Gasspeichern diese Woche',1],[N.length,C.short+'-Erwähnungen in 30 Tagen'],[earned,'davon redaktionell (ohne Pressemitteilungen und Sponsored)'],[neg,'mit negativen Punkten'],[avg+' ★',rated.length>1?'Durchschnitt auf '+rated.length+' Portalen':'auf '+(rated[0]?.name||'—')]].map(k=>`<div class="kpi${k[2]?' hot':''}"><b>${E(k[0])}</b><span>${E(k[1])}</span></div>`).join('');
   D.market.forEach((m,i)=>{const c=cur==='octopus'?m.comms:(m.commsBy||{})[cur];const el=$('cm'+i);el.hidden=!c;if(c)el.innerHTML=`<b>So kann ${E(C.short)} das Thema nutzen</b><p><span>Haltung:</span> ${E(c.stance)}</p><p><span>Angebote:</span> ${E(c.services)}</p><p><span>Mögliche Botschaft:</span> ${E(c.message)}</p>`});
   $('navco').textContent=C.short+' in den Medien';$('coh').textContent=C.short+' in den Medien';
   $('osub').textContent='Alle gefundenen Artikel, die '+C.name+' im deutschen Markt erwähnen, '+C.window+'. Eine Stimmungszelle bleibt leer, wenn der Artikel in dieser Hinsicht neutral ist.'+(cur==='octopus'?'':' Die Zusammenfassungen beruhen auf Überschrift und Teaser; bitte vor einer Weitergabe den Artikel prüfen.');
